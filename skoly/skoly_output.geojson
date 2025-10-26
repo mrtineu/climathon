@@ -1,0 +1,3979 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000001,
+        "nazov": "Materská škola - Bratislava, Beskydská",
+        "adresa": "Beskydská 7, 81105 Bratislava-Staré Mesto",
+        "pocet_ziakov": 37,
+        "pocet_ucitelov": 89,
+        "kapacita": 445,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.1148362,
+          48.1574023
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000007,
+        "nazov": "Materská škola - Bratislava, Búdková",
+        "adresa": "Búdková 21, 81104 Bratislava-Staré Mesto",
+        "pocet_ziakov": 53,
+        "pocet_ucitelov": 89,
+        "kapacita": 445,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.0889777,
+          48.1549801
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000022,
+        "nazov": "ZŠ s VJM - Bratislava, Dunajská",
+        "adresa": "Dunajská 13, 81484 Bratislava-Staré Mesto",
+        "pocet_ziakov": 259,
+        "pocet_ucitelov": 43,
+        "kapacita": 215,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.1168321,
+          48.1453773
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000028,
+        "nazov": "Materská škola - Bratislava, Ferienčíkova",
+        "adresa": "Ferienčíkova 12, 81108 Bratislava-Staré Mesto",
+        "pocet_ziakov": 36,
+        "pocet_ucitelov": 89,
+        "kapacita": 445,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.1204836,
+          48.1466673
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000037,
+        "nazov": "Materská škola - Bratislava, Gorazdova",
+        "adresa": "Gorazdova 6, 81104 Bratislava-Staré Mesto",
+        "pocet_ziakov": 119,
+        "pocet_ucitelov": 89,
+        "kapacita": 445,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.0986354,
+          48.1582306
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000043,
+        "nazov": "Materská škola pri ZŠ - Bratislava, Grösslingová",
+        "adresa": "Grösslingová 48, 81109 Bratislava-Staré Mesto",
+        "pocet_ziakov": 80,
+        "pocet_ucitelov": 17,
+        "kapacita": 85,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.1217139,
+          48.1449631
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000045,
+        "nazov": "ZŠ s MŠ - Bratislava, Grösslingová",
+        "adresa": "Grösslingová 48, 81109 Bratislava-Staré Mesto",
+        "pocet_ziakov": 529,
+        "pocet_ucitelov": 34,
+        "kapacita": 170,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.1217139,
+          48.1449631
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000046,
+        "nazov": "Materská škola - Bratislava, Heydukova",
+        "adresa": "Heydukova 25, 81102 Bratislava-Staré Mesto",
+        "pocet_ziakov": 81,
+        "pocet_ucitelov": 89,
+        "kapacita": 445,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.1134407,
+          48.1477724
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000048,
+        "nazov": "ZŠ - Bratislava, Hlboká c.",
+        "adresa": "Hlboká cesta 4, 81104 Bratislava-Staré Mesto",
+        "pocet_ziakov": 398,
+        "pocet_ucitelov": 32,
+        "kapacita": 160,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.1031794,
+          48.1559281
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000052,
+        "nazov": "Materská škola - Bratislava, Javorinská",
+        "adresa": "Javorinská 9, 81107 Bratislava-Staré Mesto",
+        "pocet_ziakov": 83,
+        "pocet_ucitelov": 89,
+        "kapacita": 445,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.0916983,
+          48.1487725
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000055,
+        "nazov": "ZŠ - Bratislava, Jelenia",
+        "adresa": "Jelenia 16, 81105 Bratislava-Staré Mesto",
+        "pocet_ziakov": 426,
+        "pocet_ucitelov": 36,
+        "kapacita": 180,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.1122382,
+          48.1575491
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000066,
+        "nazov": "Materská škola - Bratislava, Karadžičova",
+        "adresa": "Karadžičova 51, 81107 Bratislava-Staré Mesto",
+        "pocet_ziakov": 82,
+        "pocet_ucitelov": 89,
+        "kapacita": 445,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.1250325,
+          48.15437
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000072,
+        "nazov": "Materská škola - Bratislava, Kuzmányho",
+        "adresa": "Kuzmányho 9, 81106 Bratislava-Staré Mesto",
+        "pocet_ziakov": 56,
+        "pocet_ucitelov": 89,
+        "kapacita": 445,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.1035507,
+          48.1497008
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000075,
+        "nazov": "Materská škola - Bratislava, Malá",
+        "adresa": "Malá 6, 81102 Bratislava-Staré Mesto",
+        "pocet_ziakov": 29,
+        "pocet_ucitelov": 89,
+        "kapacita": 445,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.0786754,
+          48.1467263
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000083,
+        "nazov": "ZŠ - Bratislava, Mudroňova",
+        "adresa": "Mudroňova 83, 81103 Bratislava-Staré Mesto",
+        "pocet_ziakov": 605,
+        "pocet_ucitelov": 39,
+        "kapacita": 195,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.0907224,
+          48.1507947
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000111,
+        "nazov": "EP-ZŠ - Bratislava, Podjavorinskej",
+        "adresa": "Podjavorinskej 1, 81101 Bratislava-Staré Mesto",
+        "pocet_ziakov": 0,
+        "pocet_ucitelov": 33,
+        "kapacita": 165,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.100714,
+          48.1459727
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000113,
+        "nazov": "EP-MŠ pri ZŠ - Bratislava, Podjavorinskej",
+        "adresa": "Podjavorinskej 1, 81101 Bratislava-Staré Mesto",
+        "pocet_ziakov": 27,
+        "pocet_ucitelov": 10,
+        "kapacita": 50,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.100714,
+          48.1459727
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000118,
+        "nazov": "ZŠ s MŠ Milana Hodžu - Bratislava, Škarniclova",
+        "adresa": "Škarniclova 1, 81101 Bratislava-Staré Mesto",
+        "pocet_ziakov": 415,
+        "pocet_ucitelov": 33,
+        "kapacita": 165,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.0992587,
+          48.1448131
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000122,
+        "nazov": "Materská škola - Bratislava, Špitálska",
+        "adresa": "Špitálska 49, 81108 Bratislava-Staré Mesto",
+        "pocet_ziakov": 37,
+        "pocet_ucitelov": 89,
+        "kapacita": 445,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.1166524,
+          48.1488944
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000130,
+        "nazov": "Materská škola - Bratislava, Šulekova",
+        "adresa": "Šulekova 35, 81103 Bratislava-Staré Mesto",
+        "pocet_ziakov": 119,
+        "pocet_ucitelov": 12,
+        "kapacita": 60,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.0923977,
+          48.1518755
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000132,
+        "nazov": "Materská škola - Bratislava, Tabaková",
+        "adresa": "Tabaková 10, 81107 Bratislava-Staré Mesto",
+        "pocet_ziakov": 61,
+        "pocet_ucitelov": 89,
+        "kapacita": 445,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.1167682,
+          48.1563431
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000135,
+        "nazov": "Materská škola - Bratislava, Timravina",
+        "adresa": "Timravina 6, 81106 Bratislava-Staré Mesto",
+        "pocet_ziakov": 73,
+        "pocet_ucitelov": 8,
+        "kapacita": 40,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.0995553,
+          48.1509265
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000137,
+        "nazov": "Materská škola - Óvoda - Bratislava,  29.augusta",
+        "adresa": "Ulica 29. augusta 6, 81107 Bratislava-Staré Mesto",
+        "pocet_ziakov": 68,
+        "pocet_ucitelov": 89,
+        "kapacita": 445,
+        "geocoded": false
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000152,
+        "nazov": "Materská škola - Bratislava, Vazovova",
+        "adresa": "Vazovova 16, 81107 Bratislava-Staré Mesto",
+        "pocet_ziakov": 61,
+        "pocet_ucitelov": 89,
+        "kapacita": 445,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.1211189,
+          48.1536293
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000155,
+        "nazov": "ZŠ - Bratislava, Vazovova",
+        "adresa": "Vazovova 4, 81107 Bratislava-Staré Mesto",
+        "pocet_ziakov": 746,
+        "pocet_ucitelov": 55,
+        "kapacita": 275,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.1170792,
+          48.1539079
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000163,
+        "nazov": "EP - materská škola - Bratislava, Dudvážska",
+        "adresa": "Dudvážska 5099/4, 82106 Bratislava-Podunajské Bis",
+        "pocet_ziakov": 0,
+        "pocet_ucitelov": 39,
+        "kapacita": 195,
+        "geocoded": false
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000164,
+        "nazov": "EP - materská škola - Bratislava, Estónska",
+        "adresa": "Estónska 5209/7, 82106 Bratislava-Podunajské Bis",
+        "pocet_ziakov": 0,
+        "pocet_ucitelov": 29,
+        "kapacita": 145,
+        "geocoded": false
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000165,
+        "nazov": "EP - materská škola - Bratislava, Latorická",
+        "adresa": "Latorická 5115/2, 82106 Bratislava-Podunajské Bis",
+        "pocet_ziakov": 0,
+        "pocet_ucitelov": 39,
+        "kapacita": 195,
+        "geocoded": false
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000166,
+        "nazov": "EP - materská škola - Bratislava, Podzáhradná",
+        "adresa": "Podzáhradná 10063/1, 82106 Bratislava-Podunajské Bis",
+        "pocet_ziakov": 0,
+        "pocet_ucitelov": 29,
+        "kapacita": 145,
+        "geocoded": false
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000172,
+        "nazov": "ZŠ - Bratislava, Bieloruská",
+        "adresa": "Bieloruská 1, 82106 Bratislava-Podunajské Bis",
+        "pocet_ziakov": 405,
+        "pocet_ucitelov": 29,
+        "kapacita": 145,
+        "geocoded": false
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000177,
+        "nazov": "ZŠ - Bratislava, Biskupická",
+        "adresa": "Biskupická 21, 82106 Bratislava-Podunajské Bis",
+        "pocet_ziakov": 232,
+        "pocet_ucitelov": 20,
+        "kapacita": 100,
+        "geocoded": false
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000187,
+        "nazov": "Materská škola - Bratislava, Estónska",
+        "adresa": "Estónska 5207/3, 82106 Bratislava-Podunajské Bis",
+        "pocet_ziakov": 290,
+        "pocet_ucitelov": 29,
+        "kapacita": 145,
+        "geocoded": false
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000194,
+        "nazov": "Materská škola - Bratislava, Linzbothova",
+        "adresa": "Linzbothova 9847/18, 82106 Bratislava-Podunajské Bis",
+        "pocet_ziakov": 404,
+        "pocet_ucitelov": 39,
+        "kapacita": 195,
+        "geocoded": false
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000197,
+        "nazov": "ZŠ - Bratislava, Podzáhradná",
+        "adresa": "Podzáhradná 51, 82107 Bratislava-Podunajské Bis",
+        "pocet_ziakov": 613,
+        "pocet_ucitelov": 41,
+        "kapacita": 205,
+        "geocoded": false
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000199,
+        "nazov": "EP-MŠ pri ZŠ s VJM - Bratislava, Staromlynská",
+        "adresa": "Staromlynská 51, 82106 Bratislava-Podunajské Bis",
+        "pocet_ziakov": 44,
+        "pocet_ucitelov": 6,
+        "kapacita": 30,
+        "geocoded": false
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000201,
+        "nazov": "ZŠ s MŠ - VJM - Bratislava, Vetvárska",
+        "adresa": "Vetvárska 7, 82106 Bratislava-Podunajské Bis",
+        "pocet_ziakov": 123,
+        "pocet_ucitelov": 13,
+        "kapacita": 65,
+        "geocoded": false
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000203,
+        "nazov": "EP - materská škola - Bratislava, Astrová",
+        "adresa": "Astrová 5, 82101 Bratislava-Ružinov",
+        "pocet_ziakov": 0,
+        "pocet_ucitelov": 30,
+        "kapacita": 150,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.1587115,
+          48.1556039
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000216,
+        "nazov": "Materská škola - Bratislava, Bancíkovej",
+        "adresa": "Bancíkovej 2, 82103 Bratislava-Ružinov",
+        "pocet_ziakov": 162,
+        "pocet_ucitelov": 16,
+        "kapacita": 80,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.1744516,
+          48.1528978
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000224,
+        "nazov": "EP - materská škola - Bratislava, Budovateľská",
+        "adresa": "Budovateľská 10, 82108 Bratislava-Ružinov",
+        "pocet_ziakov": 0,
+        "pocet_ucitelov": 17,
+        "kapacita": 85,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.1269447,
+          48.1489163
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000228,
+        "nazov": "ZŠ - Bratislava, Drieňová",
+        "adresa": "Drieňová 16, 82103 Bratislava-Ružinov",
+        "pocet_ziakov": 850,
+        "pocet_ucitelov": 59,
+        "kapacita": 295,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.1517138,
+          48.1595832
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000236,
+        "nazov": "Materská škola - Bratislava, Exnárova",
+        "adresa": "Exnárova 6, 82103 Bratislava-Ružinov",
+        "pocet_ziakov": 138,
+        "pocet_ucitelov": 15,
+        "kapacita": 75,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.1686349,
+          48.1565213
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000240,
+        "nazov": "EP - materská škola - Bratislava, Gemerská",
+        "adresa": "Gemerská 4, 82108 Bratislava-Ružinov",
+        "pocet_ziakov": 0,
+        "pocet_ucitelov": 16,
+        "kapacita": 80,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.1362037,
+          48.1505821
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000245,
+        "nazov": "EP - materská škola - Bratislava, Haburská",
+        "adresa": "Haburská 4, 82103 Bratislava-Ružinov",
+        "pocet_ziakov": 0,
+        "pocet_ucitelov": 17,
+        "kapacita": 85,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.1512882,
+          48.1622321
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000246,
+        "nazov": "EP - materská škola - Bratislava, Haburská",
+        "adresa": "Haburská 6, 82101 Bratislava-Ružinov",
+        "pocet_ziakov": 0,
+        "pocet_ucitelov": 31,
+        "kapacita": 155,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.1530978,
+          48.1623927
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000269,
+        "nazov": "SŠ-ZŠ - Bratislava, Košická",
+        "adresa": "Košická, 82109 Bratislava-Ružinov",
+        "pocet_ziakov": 218,
+        "pocet_ucitelov": 96,
+        "kapacita": 480,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.1326299,
+          48.1462555
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000273,
+        "nazov": "ZŠ - Bratislava, Kulíškova",
+        "adresa": "Kulíškova 8, 82108 Bratislava-Ružinov",
+        "pocet_ziakov": 431,
+        "pocet_ucitelov": 30,
+        "kapacita": 150,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.130904,
+          48.1513647
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000277,
+        "nazov": "ZŠ - Bratislava, Medzilaborecká",
+        "adresa": "Medzilaborecká 11, 82101 Bratislava-Ružinov",
+        "pocet_ziakov": 582,
+        "pocet_ucitelov": 45,
+        "kapacita": 225,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.1575111,
+          48.1603061
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000281,
+        "nazov": "Materská škola - Bratislava, Medzilaborecká",
+        "adresa": "Medzilaborecká 4, 82103 Bratislava-Ružinov",
+        "pocet_ziakov": 169,
+        "pocet_ucitelov": 17,
+        "kapacita": 85,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.1583807,
+          48.1595604
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000287,
+        "nazov": "ZŠ - Bratislava, Mierová",
+        "adresa": "Mierová 46, 82105 Bratislava-Ružinov",
+        "pocet_ziakov": 552,
+        "pocet_ucitelov": 41,
+        "kapacita": 205,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.1636329,
+          48.1484398
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000292,
+        "nazov": "Materská škola - Bratislava, Miletičova",
+        "adresa": "Miletičova 37, 82109 Bratislava-Ružinov",
+        "pocet_ziakov": 165,
+        "pocet_ucitelov": 16,
+        "kapacita": 80,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.1411616,
+          48.150386
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000294,
+        "nazov": "EP - materská škola - Bratislava, Nevädzová",
+        "adresa": "Nevädzová 12, 82101 Bratislava-Ružinov",
+        "pocet_ziakov": 0,
+        "pocet_ucitelov": 30,
+        "kapacita": 150,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.1621602,
+          48.152282
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000298,
+        "nazov": "ZŠ - Bratislava, Nevädzová",
+        "adresa": "Nevädzová 2, 82101 Bratislava-Ružinov",
+        "pocet_ziakov": 769,
+        "pocet_ucitelov": 48,
+        "kapacita": 240,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.1548615,
+          48.1518306
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000308,
+        "nazov": "SŠ-ZŠ(PYP) - Bratislava, Novohradská",
+        "adresa": "Novohradská 3, 82109 Bratislava-Ružinov",
+        "pocet_ziakov": 104,
+        "pocet_ucitelov": 96,
+        "kapacita": 480,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.134489,
+          48.1459056
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000320,
+        "nazov": "ZŠ - Bratislava, Ostredková",
+        "adresa": "Ostredková 14, 82102 Bratislava-Ružinov",
+        "pocet_ziakov": 960,
+        "pocet_ucitelov": 70,
+        "kapacita": 350,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.171044,
+          48.1608275
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000323,
+        "nazov": "EP - materská škola - Bratislava, Palkovičova 11/A",
+        "adresa": "Palkovičova 11/A, 82108 Bratislava-Ružinov",
+        "pocet_ziakov": 0,
+        "pocet_ucitelov": 20,
+        "kapacita": 100,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.1384478,
+          48.1579117
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000326,
+        "nazov": "Materská škola - Bratislava, Piesočná",
+        "adresa": "Piesočná 2, 82104 Bratislava-Ružinov",
+        "pocet_ziakov": 241,
+        "pocet_ucitelov": 24,
+        "kapacita": 120,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.1709862,
+          48.1660976
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000327,
+        "nazov": "Materská škola - Bratislava, Pivonková",
+        "adresa": "Pivonková 9, 82101 Bratislava-Ružinov",
+        "pocet_ziakov": 314,
+        "pocet_ucitelov": 30,
+        "kapacita": 150,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.152269,
+          48.1526013
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000329,
+        "nazov": "Materská škola - Bratislava, Prešovská",
+        "adresa": "Prešovská 28, 82108 Bratislava-Ružinov",
+        "pocet_ziakov": 198,
+        "pocet_ucitelov": 20,
+        "kapacita": 100,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.1391065,
+          48.1574185
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000331,
+        "nazov": "EP - materská škola - Bratislava, Rádiová",
+        "adresa": "Rádiová 52, 82104 Bratislava-Ružinov",
+        "pocet_ziakov": 0,
+        "pocet_ucitelov": 24,
+        "kapacita": 120,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.1658627,
+          48.1745827
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000336,
+        "nazov": "ZŠ - Bratislava, Ružová dolina",
+        "adresa": "Ružová dolina 29, 82109 Bratislava-Ružinov",
+        "pocet_ziakov": 687,
+        "pocet_ucitelov": 37,
+        "kapacita": 185,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.1435648,
+          48.1503467
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000358,
+        "nazov": "Materská škola - Bratislava, Stálicová",
+        "adresa": "Stálicová 2, 82102 Bratislava-Ružinov",
+        "pocet_ziakov": 333,
+        "pocet_ucitelov": 31,
+        "kapacita": 155,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.1639309,
+          48.1628212
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000365,
+        "nazov": "EP - materská škola - Bratislava, Šalviová",
+        "adresa": "Šalviová 5, 82101 Bratislava-Ružinov",
+        "pocet_ziakov": 0,
+        "pocet_ucitelov": 30,
+        "kapacita": 150,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.159814,
+          48.1533354
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000367,
+        "nazov": "Materská škola - Bratislava, Šťastná",
+        "adresa": "Šťastná 26, 82705 Bratislava-Ružinov",
+        "pocet_ziakov": 158,
+        "pocet_ucitelov": 17,
+        "kapacita": 85,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.1741879,
+          48.1460284
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000370,
+        "nazov": "EP - materská škola - Bratislava, Tekovská",
+        "adresa": "Tekovská 7-9, 82108 Bratislava-Ružinov",
+        "pocet_ziakov": 0,
+        "pocet_ucitelov": 17,
+        "kapacita": 85,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.1343692,
+          48.1473759
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000379,
+        "nazov": "Materská škola - Bratislava, Velehradská",
+        "adresa": "Velehradská 24, 82108 Bratislava-Ružinov",
+        "pocet_ziakov": 161,
+        "pocet_ucitelov": 17,
+        "kapacita": 85,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.1322313,
+          48.1502051
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000384,
+        "nazov": "ZŠ - Bratislava, Vrútocká",
+        "adresa": "Vrútocká 58, 82104 Bratislava-Ružinov",
+        "pocet_ziakov": 541,
+        "pocet_ucitelov": 37,
+        "kapacita": 185,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.1691889,
+          48.171078
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000389,
+        "nazov": "Materská škola - Bratislava, Západná",
+        "adresa": "Západná 2, 82104 Bratislava-Ružinov",
+        "pocet_ziakov": 180,
+        "pocet_ucitelov": 17,
+        "kapacita": 85,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.1673073,
+          48.1592231
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000394,
+        "nazov": "EP - materská škola - Bratislava, Hnilecká",
+        "adresa": "Hnilecká 2, 82107 Bratislava-Vrakuňa",
+        "pocet_ziakov": 0,
+        "pocet_ucitelov": 24,
+        "kapacita": 120,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.21255,
+          48.140479
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000396,
+        "nazov": "Materská škola - Bratislava, Kaméliová",
+        "adresa": "Kaméliová 10, 82107 Bratislava-Vrakuňa",
+        "pocet_ziakov": 246,
+        "pocet_ucitelov": 24,
+        "kapacita": 120,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.2056917,
+          48.1387228
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000397,
+        "nazov": "Materská škola - Bratislava, Kríková",
+        "adresa": "Kríková 20, 82107 Bratislava-Vrakuňa",
+        "pocet_ziakov": 151,
+        "pocet_ucitelov": 16,
+        "kapacita": 80,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.208117,
+          48.143103
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000401,
+        "nazov": "ZŠ - Bratislava, Rajčianska",
+        "adresa": "Rajčianska 3, 82107 Bratislava-Vrakuňa",
+        "pocet_ziakov": 726,
+        "pocet_ucitelov": 51,
+        "kapacita": 255,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.2104973,
+          48.138965
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000406,
+        "nazov": "ZŠ - Bratislava, Železničná",
+        "adresa": "Železničná 14, 82107 Bratislava-Vrakuňa",
+        "pocet_ziakov": 826,
+        "pocet_ucitelov": 53,
+        "kapacita": 265,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.2087973,
+          48.1459427
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000410,
+        "nazov": "ZŠ - Bratislava, Žitavská",
+        "adresa": "Žitavská 1, 82107 Bratislava-Vrakuňa",
+        "pocet_ziakov": 498,
+        "pocet_ucitelov": 36,
+        "kapacita": 180,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.2105446,
+          48.1415435
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000414,
+        "nazov": "EP - MŠ pri ZŠ - Bratislava, Cádrova",
+        "adresa": "Cádrova 15, 83101 Bratislava-Nové Mesto",
+        "pocet_ziakov": 50,
+        "pocet_ucitelov": 22,
+        "kapacita": 110,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.1001986,
+          48.1645321
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000417,
+        "nazov": "ZŠ s MŠ - Bratislava, Cádrova",
+        "adresa": "Cádrova 23, 83101 Bratislava-Nové Mesto",
+        "pocet_ziakov": 407,
+        "pocet_ucitelov": 28,
+        "kapacita": 140,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.1002412,
+          48.1641965
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000431,
+        "nazov": "ZŠ s MŠ - Bratislava, Česká",
+        "adresa": "Česká 10, 83103 Bratislava-Nové Mesto",
+        "pocet_ziakov": 301,
+        "pocet_ucitelov": 20,
+        "kapacita": 100,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.1282398,
+          48.1629482
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000452,
+        "nazov": "ZŠ s MŠ - Bratislava, Jeséniova",
+        "adresa": "Jeséniova 54, 83101 Bratislava-Nové Mesto",
+        "pocet_ziakov": 333,
+        "pocet_ucitelov": 31,
+        "kapacita": 155,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.1029422,
+          48.1716145
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000455,
+        "nazov": "EP - MŠ pri ZŠ - Bratislava, Jeséniova",
+        "adresa": "Jeséniova 61, 83101 Bratislava-Nové Mesto",
+        "pocet_ziakov": 134,
+        "pocet_ucitelov": 18,
+        "kapacita": 90,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.1014647,
+          48.1710212
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000462,
+        "nazov": "EP - MŠ pri ZŠ - Bratislava, Legerského",
+        "adresa": "Legerského 18, 83102 Bratislava-Nové Mesto",
+        "pocet_ziakov": 83,
+        "pocet_ucitelov": 36,
+        "kapacita": 180,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.1218162,
+          48.1655396
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000465,
+        "nazov": "EP - MŠ pri ZŠ - Bratislava, Letná",
+        "adresa": "Letná 7, 83103 Bratislava-Nové Mesto",
+        "pocet_ziakov": 113,
+        "pocet_ucitelov": 28,
+        "kapacita": 140,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.1312233,
+          48.1711709
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000474,
+        "nazov": "EP - MŠ pri ZŠ - Bratislava, Na Revíne",
+        "adresa": "Na Revíne 14, 83101 Bratislava-Nové Mesto",
+        "pocet_ziakov": 70,
+        "pocet_ucitelov": 22,
+        "kapacita": 110,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.0956789,
+          48.1678928
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000476,
+        "nazov": "ZŠ s MŠ - Bratislava, Odborárska",
+        "adresa": "Odborárska 2, 83102 Bratislava-Nové Mesto",
+        "pocet_ziakov": 326,
+        "pocet_ucitelov": 26,
+        "kapacita": 130,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.1332932,
+          48.181419
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000477,
+        "nazov": "Materská škola pri ZŠ - Bratislava, Odborárska",
+        "adresa": "Odborárska 2, 83102 Bratislava-Nové Mesto",
+        "pocet_ziakov": 87,
+        "pocet_ucitelov": 14,
+        "kapacita": 70,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.1332932,
+          48.181419
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000482,
+        "nazov": "EP - MŠ pri ZŠ - Bratislava, Osadná",
+        "adresa": "Osadná 5, 83103 Bratislava-Nové Mesto",
+        "pocet_ziakov": 32,
+        "pocet_ucitelov": 13,
+        "kapacita": 65,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.1300232,
+          48.1623228
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000485,
+        "nazov": "EP - MŠ pri ZŠ - Bratislava, Pionierska 12/A",
+        "adresa": "Pionierska 12/A, 83102 Bratislava-Nové Mesto",
+        "pocet_ziakov": 81,
+        "pocet_ucitelov": 36,
+        "kapacita": 180,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.1195207,
+          48.1628083
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000496,
+        "nazov": "EP - MŠ pri ZŠ - Bratislava, Rešetkova",
+        "adresa": "Rešetkova 6, 83103 Bratislava-Nové Mesto",
+        "pocet_ziakov": 49,
+        "pocet_ucitelov": 13,
+        "kapacita": 65,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.1303195,
+          48.1639171
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000497,
+        "nazov": "ZŠ s MŠ - Bratislava, Riazanská",
+        "adresa": "Riazanská 75, 83103 Bratislava-Nové Mesto",
+        "pocet_ziakov": 338,
+        "pocet_ucitelov": 32,
+        "kapacita": 160,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.1316248,
+          48.1717075
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000504,
+        "nazov": "ZŠ s MŠ - Bratislava, Sibírska",
+        "adresa": "Sibírska 39, 83102 Bratislava-Nové Mesto",
+        "pocet_ziakov": 533,
+        "pocet_ucitelov": 37,
+        "kapacita": 185,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.1221698,
+          48.1644731
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000507,
+        "nazov": "EP - MŠ pri ZŠ - Bratislava, Šancová",
+        "adresa": "Šancová 65, 83104 Bratislava-Nové Mesto",
+        "pocet_ziakov": 93,
+        "pocet_ucitelov": 23,
+        "kapacita": 115,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.1229494,
+          48.1589508
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000512,
+        "nazov": "EP - MŠ pri ZŠ - Bratislava, Šuňavcova",
+        "adresa": "Šuňavcova 13, 83102 Bratislava-Nové Mesto",
+        "pocet_ziakov": 81,
+        "pocet_ucitelov": 36,
+        "kapacita": 180,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.1204058,
+          48.16385
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000514,
+        "nazov": "EP - MŠ pri ZŠ - Bratislava, Teplická",
+        "adresa": "Teplická 5, 83102 Bratislava-Nové Mesto",
+        "pocet_ziakov": 85,
+        "pocet_ucitelov": 28,
+        "kapacita": 140,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.1256144,
+          48.1733679
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000524,
+        "nazov": "ZŠ s MŠ - Bratislava, Za kasárňou",
+        "adresa": "Za kasárňou 2, 83103 Bratislava-Nové Mesto",
+        "pocet_ziakov": 857,
+        "pocet_ucitelov": 60,
+        "kapacita": 300,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.1354719,
+          48.167879
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000530,
+        "nazov": "Materská škola - Bratislava, Barónka",
+        "adresa": "Barónka 17, 83106 Bratislava-Rača",
+        "pocet_ziakov": 130,
+        "pocet_ucitelov": 13,
+        "kapacita": 65,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.1479477,
+          48.2097034
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000532,
+        "nazov": "Materská škola - Bratislava, Cyprichova",
+        "adresa": "Cyprichova 74, 83154 Bratislava-Rača",
+        "pocet_ziakov": 80,
+        "pocet_ucitelov": 8,
+        "kapacita": 40,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.1460672,
+          48.198878
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000541,
+        "nazov": "Materská škola - Bratislava, Gelnická",
+        "adresa": "Gelnická 34, 83106 Bratislava-Rača",
+        "pocet_ziakov": 110,
+        "pocet_ucitelov": 14,
+        "kapacita": 70,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.1543578,
+          48.2137092
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000552,
+        "nazov": "ZŠ s MŠ - Bratislava, Hubeného",
+        "adresa": "Hubeného 25, 83153 Bratislava-Rača",
+        "pocet_ziakov": 805,
+        "pocet_ucitelov": 50,
+        "kapacita": 250,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.1447962,
+          48.2003287
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000553,
+        "nazov": "Materská škola pri ZŠ - Bratislava, Hubeného",
+        "adresa": "Hubeného 25, 83154 Bratislava-Rača",
+        "pocet_ziakov": 104,
+        "pocet_ucitelov": 23,
+        "kapacita": 115,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.1447962,
+          48.2003287
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000567,
+        "nazov": "Materská škola - Bratislava, Plickova",
+        "adresa": "Plickova 16, 83106 Bratislava-Rača",
+        "pocet_ziakov": 88,
+        "pocet_ucitelov": 8,
+        "kapacita": 40,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.1502311,
+          48.2101252
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000569,
+        "nazov": "Materská škola - Bratislava, Pri Šajbách 22A",
+        "adresa": "Pri Šajbách 22A, 83106 Bratislava-Rača",
+        "pocet_ziakov": 98,
+        "pocet_ucitelov": 10,
+        "kapacita": 50,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.1615458,
+          48.2022033
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000571,
+        "nazov": "Materská škola - Bratislava, Tbiliská",
+        "adresa": "Tbiliská 2, 83106 Bratislava-Rača",
+        "pocet_ziakov": 101,
+        "pocet_ucitelov": 13,
+        "kapacita": 65,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.1593988,
+          48.21385
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000575,
+        "nazov": "ZŠ - Bratislava, Tbiliská",
+        "adresa": "Tbiliská 4, 83106 Bratislava-Rača",
+        "pocet_ziakov": 835,
+        "pocet_ucitelov": 55,
+        "kapacita": 275,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.1618043,
+          48.2150405
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000577,
+        "nazov": "Materská škola - Bratislava, Koniarkova",
+        "adresa": "Koniarkova 9, 83107 Bratislava-Vajnory",
+        "pocet_ziakov": 190,
+        "pocet_ucitelov": 16,
+        "kapacita": 80,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.2043383,
+          48.2081161
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000583,
+        "nazov": "ZŠ - Bratislava, Osloboditeľská",
+        "adresa": "Osloboditeľská 1, 83107 Bratislava-Vajnory",
+        "pocet_ziakov": 458,
+        "pocet_ucitelov": 36,
+        "kapacita": 180,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.2040953,
+          48.2048593
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000594,
+        "nazov": "EP-ZŠ - Bratislava, Ivana Bukovčana",
+        "adresa": "Ivana Bukovčana 1, 84108 Bratislava-Dev. Nová Ves",
+        "pocet_ziakov": 0,
+        "pocet_ucitelov": 67,
+        "kapacita": 335,
+        "geocoded": false
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000596,
+        "nazov": "EP-Materská škola - Bratislava, J.Smreka",
+        "adresa": "Jána Smreka 8, 84108 Bratislava-Dev. Nová Ves",
+        "pocet_ziakov": 0,
+        "pocet_ucitelov": 39,
+        "kapacita": 195,
+        "geocoded": false
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000597,
+        "nazov": "EP-Materská škola - Bratislava, Milana Marečka",
+        "adresa": "Milana Marečka 16, 84108 Bratislava-Dev. Nová Ves",
+        "pocet_ziakov": 0,
+        "pocet_ucitelov": 34,
+        "kapacita": 170,
+        "geocoded": false
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000603,
+        "nazov": "Materská škola - Bratislava, Kremeľská",
+        "adresa": "Kremeľská 36, 84110 Bratislava-Devín",
+        "pocet_ziakov": 50,
+        "pocet_ucitelov": 7,
+        "kapacita": 35,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.9864421,
+          48.1737004
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000609,
+        "nazov": "ZŠ - Bratislava, Ivana Bukovčana",
+        "adresa": "Ivana Bukovčana 3, 84108 Bratislava-Dev. Nová Ves",
+        "pocet_ziakov": 929,
+        "pocet_ucitelov": 67,
+        "kapacita": 335,
+        "geocoded": false
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000616,
+        "nazov": "Materská škola - Bratislava, Milana Marečka",
+        "adresa": "Milana Marečka 20, 84108 Bratislava-Dev. Nová Ves",
+        "pocet_ziakov": 344,
+        "pocet_ucitelov": 34,
+        "kapacita": 170,
+        "geocoded": false
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000621,
+        "nazov": "ZŠ - Bratislava, Pavla Horova",
+        "adresa": "Pavla Horova 16, 84108 Bratislava-Dev. Nová Ves",
+        "pocet_ziakov": 511,
+        "pocet_ucitelov": 34,
+        "kapacita": 170,
+        "geocoded": false
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000623,
+        "nazov": "Materská škola - Bratislava, Pavla Horova",
+        "adresa": "Pavla Horova 3, 84108 Bratislava-Dev. Nová Ves",
+        "pocet_ziakov": 333,
+        "pocet_ucitelov": 39,
+        "kapacita": 195,
+        "geocoded": false
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000638,
+        "nazov": "Materská škola - Bratislava, Bazovského",
+        "adresa": "Bazovského 4, 84101 Bratislava-Dúbravka",
+        "pocet_ziakov": 69,
+        "pocet_ucitelov": 98,
+        "kapacita": 490,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.0426457,
+          48.1831399
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000640,
+        "nazov": "ZŠ - Bratislava, Beňovského",
+        "adresa": "Beňovského 1, 84101 Bratislava-Dúbravka",
+        "pocet_ziakov": 748,
+        "pocet_ucitelov": 39,
+        "kapacita": 195,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.0490067,
+          48.1812326
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000651,
+        "nazov": "Materská škola - Bratislava, Cabanova",
+        "adresa": "Cabanova 44, 84102 Bratislava-Dúbravka",
+        "pocet_ziakov": 98,
+        "pocet_ucitelov": 98,
+        "kapacita": 490,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.026382,
+          48.1948136
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000654,
+        "nazov": "Materská škola - Bratislava, Damborského",
+        "adresa": "Damborského 3, 84101 Bratislava-Dúbravka",
+        "pocet_ziakov": 80,
+        "pocet_ucitelov": 98,
+        "kapacita": 490,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.0470254,
+          48.180161
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000657,
+        "nazov": "Materská škola - Bratislava, Galbavého",
+        "adresa": "Galbavého 5, 84101 Bratislava-Dúbravka",
+        "pocet_ziakov": 85,
+        "pocet_ucitelov": 98,
+        "kapacita": 490,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.0368983,
+          48.1836158
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000670,
+        "nazov": "Materská škola - Bratislava, Nejedlého",
+        "adresa": "Nejedlého 8, 84102 Bratislava-Dúbravka",
+        "pocet_ziakov": 85,
+        "pocet_ucitelov": 98,
+        "kapacita": 490,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.0371006,
+          48.1933225
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000671,
+        "nazov": "ZŠ - Bratislava, Nejedlého",
+        "adresa": "Nejedlého 8, 84102 Bratislava-Dúbravka",
+        "pocet_ziakov": 537,
+        "pocet_ucitelov": 39,
+        "kapacita": 195,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.0371006,
+          48.1933225
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000675,
+        "nazov": "Materská škola - Bratislava, Ožvoldíkova",
+        "adresa": "Ožvoldíkova 15, 84102 Bratislava-Dúbravka",
+        "pocet_ziakov": 84,
+        "pocet_ucitelov": 98,
+        "kapacita": 490,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.0313702,
+          48.1927441
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000684,
+        "nazov": "ZŠ - Bratislava, Pri kríži",
+        "adresa": "Pri kríži 11, 84102 Bratislava-Dúbravka",
+        "pocet_ziakov": 704,
+        "pocet_ucitelov": 44,
+        "kapacita": 220,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.0292357,
+          48.1934952
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000687,
+        "nazov": "Materská škola - Bratislava, Pri kríži",
+        "adresa": "Pri kríži 2, 84102 Bratislava-Dúbravka",
+        "pocet_ziakov": 87,
+        "pocet_ucitelov": 98,
+        "kapacita": 490,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.0278613,
+          48.1931797
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000689,
+        "nazov": "Materská škola - Bratislava, Sekurisova",
+        "adresa": "Sekurisova 10, 84102 Bratislava-Dúbravka",
+        "pocet_ziakov": 86,
+        "pocet_ucitelov": 98,
+        "kapacita": 490,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.0381646,
+          48.192062
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000691,
+        "nazov": "ZŠ - Bratislava, Sokolíkova",
+        "adresa": "Sokolíkova 2, 84101 Bratislava-Dúbravka",
+        "pocet_ziakov": 624,
+        "pocet_ucitelov": 38,
+        "kapacita": 190,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.0383448,
+          48.1810985
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000695,
+        "nazov": "Materská škola - Bratislava, Švantnerova",
+        "adresa": "Švantnerova 1, 84102 Bratislava-Dúbravka",
+        "pocet_ziakov": 87,
+        "pocet_ucitelov": 98,
+        "kapacita": 490,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.0396586,
+          48.1812138
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000697,
+        "nazov": "Materská škola - Bratislava, Ušiakova",
+        "adresa": "Ušiakova 1, 84101 Bratislava-Dúbravka",
+        "pocet_ziakov": 92,
+        "pocet_ucitelov": 98,
+        "kapacita": 490,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.0392884,
+          48.1899051
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000700,
+        "nazov": "Materská škola - Bratislava, Adámiho",
+        "adresa": "Adámiho 11, 84105 Bratislava-Karlova Ves",
+        "pocet_ziakov": 86,
+        "pocet_ucitelov": 93,
+        "kapacita": 465,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.0564834,
+          48.1520453
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000701,
+        "nazov": "Materská škola - Bratislava, Borská",
+        "adresa": "Borská 4, 84104 Bratislava-Karlova Ves",
+        "pocet_ziakov": 155,
+        "pocet_ucitelov": 93,
+        "kapacita": 465,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.0501742,
+          48.1622341
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000713,
+        "nazov": "SŠ-EP ZŠ - Bratislava, Farduszova",
+        "adresa": "Farduszova 10, 84105 Bratislava-Karlova Ves",
+        "pocet_ziakov": 0,
+        "pocet_ucitelov": 74,
+        "kapacita": 370,
+        "geocoded": false
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000720,
+        "nazov": "ZŠ - Bratislava, Karloveská",
+        "adresa": "Karloveská 61, 84104 Bratislava-Karlova Ves",
+        "pocet_ziakov": 617,
+        "pocet_ucitelov": 43,
+        "kapacita": 215,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.046598,
+          48.1634719
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000724,
+        "nazov": "Materská škola - Bratislava, Kolískova",
+        "adresa": "Kolískova 14, 84105 Bratislava-Karlova Ves",
+        "pocet_ziakov": 151,
+        "pocet_ucitelov": 93,
+        "kapacita": 465,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.0549213,
+          48.1509546
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000729,
+        "nazov": "Materská škola - Bratislava, Ladislava Sáru",
+        "adresa": "Ladislava Sáru 3, 84104 Bratislava-Karlova Ves",
+        "pocet_ziakov": 88,
+        "pocet_ucitelov": 93,
+        "kapacita": 465,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.0597831,
+          48.1510684
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000732,
+        "nazov": "Materská škola - Bratislava, Ľ.Fullu",
+        "adresa": "Ľudovíta Fullu 12, 84105 Bratislava-Karlova Ves",
+        "pocet_ziakov": 105,
+        "pocet_ucitelov": 93,
+        "kapacita": 465,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.0514435,
+          48.1536763
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000734,
+        "nazov": "Materská škola - Bratislava, Majerníkova",
+        "adresa": "Majerníkova 11, 84105 Bratislava-Karlova Ves",
+        "pocet_ziakov": 140,
+        "pocet_ucitelov": 93,
+        "kapacita": 465,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.0467148,
+          48.1514801
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000740,
+        "nazov": "Materská škola - Bratislava, Majerníkova",
+        "adresa": "Majerníkova 60, 84105 Bratislava-Karlova Ves",
+        "pocet_ziakov": 66,
+        "pocet_ucitelov": 93,
+        "kapacita": 465,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.0468859,
+          48.1552432
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000745,
+        "nazov": "ZŠ - Bratislava, Majerníkova",
+        "adresa": "Majerníkova 62, 84105 Bratislava-Karlova Ves",
+        "pocet_ziakov": 623,
+        "pocet_ucitelov": 43,
+        "kapacita": 215,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.0466129,
+          48.1550565
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000755,
+        "nazov": "Materská škola - Bratislava, Pod Rovnicami",
+        "adresa": "Pod Rovnicami 1, 84104 Bratislava-Karlova Ves",
+        "pocet_ziakov": 72,
+        "pocet_ucitelov": 93,
+        "kapacita": 465,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.0585702,
+          48.1556235
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000757,
+        "nazov": "Materská škola - Bratislava, Suchohradská",
+        "adresa": "Suchohradská 3, 84104 Bratislava-Karlova Ves",
+        "pocet_ziakov": 86,
+        "pocet_ucitelov": 93,
+        "kapacita": 465,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.0494242,
+          48.1596207
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000769,
+        "nazov": "SŠ-ZŠ - Bratislava, Tilgnerova",
+        "adresa": "Tilgnerova 14, 84105 Bratislava-Karlova Ves",
+        "pocet_ziakov": 700,
+        "pocet_ucitelov": 74,
+        "kapacita": 370,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.056587,
+          48.1551281
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000783,
+        "nazov": "Materská škola - Bratislava, Heyrovského",
+        "adresa": "Heyrovského 4, 84103 Bratislava-Lamač",
+        "pocet_ziakov": 228,
+        "pocet_ucitelov": 23,
+        "kapacita": 115,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.0481895,
+          48.1948846
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000787,
+        "nazov": "ZŠ - Bratislava, Malokarpatské nám.",
+        "adresa": "Malokarpatské nám. 1, 84103 Bratislava-Lamač",
+        "pocet_ziakov": 682,
+        "pocet_ucitelov": 48,
+        "kapacita": 240,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.0511265,
+          48.1952868
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000789,
+        "nazov": "EP - materská škola - Bratislava, Malokarpatské nám.",
+        "adresa": "Malokarpatské nám. 6, 84103 Bratislava-Lamač",
+        "pocet_ziakov": 0,
+        "pocet_ucitelov": 23,
+        "kapacita": 115,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.0541087,
+          48.1942983
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000798,
+        "nazov": "ZŠ s MŠ - Bratislava, Hargašova",
+        "adresa": "Hargašova 5, 84106 Bratislava-Záh. Bystrica",
+        "pocet_ziakov": 825,
+        "pocet_ucitelov": 47,
+        "kapacita": 235,
+        "geocoded": false
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000807,
+        "nazov": "Materská škola - Bratislava, Hraničiarska",
+        "adresa": "Hraničiarska 101, 85110 Bratislava-Čunovo",
+        "pocet_ziakov": 56,
+        "pocet_ucitelov": 11,
+        "kapacita": 55,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.2007148,
+          48.0326446
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000811,
+        "nazov": "ZŠ s MŠ - Bratislava, Trnková",
+        "adresa": "Trnková 1, 85110 Bratislava-Jarovce",
+        "pocet_ziakov": 365,
+        "pocet_ucitelov": 26,
+        "kapacita": 130,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.1101239,
+          48.0643467
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000813,
+        "nazov": "EP - MŠ pri ZŠ - Bratislava, Trnková",
+        "adresa": "Trnková 4, 85110 Bratislava-Jarovce",
+        "pocet_ziakov": 48,
+        "pocet_ucitelov": 21,
+        "kapacita": 105,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.1101161,
+          48.0648242
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000824,
+        "nazov": "Materská škola - Bratislava, Bohrova",
+        "adresa": "Bohrova 1, 85101 Bratislava-Petržalka",
+        "pocet_ziakov": 190,
+        "pocet_ucitelov": 312,
+        "kapacita": 1560,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.0973505,
+          48.1301998
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000825,
+        "nazov": "Materská škola - Bratislava, Bradáčova",
+        "adresa": "Bradáčova 4, 85102 Bratislava-Petržalka",
+        "pocet_ziakov": 83,
+        "pocet_ucitelov": 312,
+        "kapacita": 1560,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.1153694,
+          48.1137085
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000831,
+        "nazov": "ZŠ - Bratislava, Budatínska",
+        "adresa": "Budatínska 61, 85106 Bratislava-Petržalka",
+        "pocet_ziakov": 781,
+        "pocet_ucitelov": 60,
+        "kapacita": 300,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.1021335,
+          48.1033242
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000832,
+        "nazov": "Materská škola - Bratislava, Bulíkova",
+        "adresa": "Bulíkova 25, 85104 Bratislava-Petržalka",
+        "pocet_ziakov": 92,
+        "pocet_ucitelov": 312,
+        "kapacita": 1560,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.1291938,
+          48.125803
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000835,
+        "nazov": "Materská škola - Bratislava, Bzovícka",
+        "adresa": "Bzovícka 6, 85107 Bratislava-Petržalka",
+        "pocet_ziakov": 154,
+        "pocet_ucitelov": 312,
+        "kapacita": 1560,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.1174271,
+          48.0982594
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000837,
+        "nazov": "ZŠ - Bratislava, Černyševského",
+        "adresa": "Černyševského 8, 85101 Bratislava-Petržalka",
+        "pocet_ziakov": 644,
+        "pocet_ucitelov": 47,
+        "kapacita": 235,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.1095094,
+          48.1293276
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000842,
+        "nazov": "ZŠ - Bratislava, Dudova",
+        "adresa": "Dudova 2, 85102 Bratislava-Petržalka",
+        "pocet_ziakov": 681,
+        "pocet_ucitelov": 50,
+        "kapacita": 250,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.1184962,
+          48.1150134
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000856,
+        "nazov": "ZŠ - Bratislava, Gessayova",
+        "adresa": "Gessayova 2, 85103 Bratislava-Petržalka",
+        "pocet_ziakov": 519,
+        "pocet_ucitelov": 38,
+        "kapacita": 190,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.1157943,
+          48.1203029
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000860,
+        "nazov": "Materská škola - Bratislava, Gessayova",
+        "adresa": "Gessayova 31, 85103 Bratislava-Petržalka",
+        "pocet_ziakov": 90,
+        "pocet_ucitelov": 312,
+        "kapacita": 1560,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.1126735,
+          48.1197977
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000866,
+        "nazov": "Materská škola - Bratislava, Haanova",
+        "adresa": "Haanova 9, 85104 Bratislava-Petržalka",
+        "pocet_ziakov": 94,
+        "pocet_ucitelov": 312,
+        "kapacita": 1560,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.122323,
+          48.1216535
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000873,
+        "nazov": "Materská škola - Bratislava, Holíčska",
+        "adresa": "Holíčska 30, 85105 Bratislava-Petržalka",
+        "pocet_ziakov": 81,
+        "pocet_ucitelov": 312,
+        "kapacita": 1560,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.1036397,
+          48.1099366
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000875,
+        "nazov": "Materská škola - Bratislava, Holíčska",
+        "adresa": "Holíčska 50, 85105 Bratislava-Petržalka",
+        "pocet_ziakov": 40,
+        "pocet_ucitelov": 312,
+        "kapacita": 1560,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.1026347,
+          48.1090709
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000876,
+        "nazov": "ZŠ - Bratislava, Holíčska",
+        "adresa": "Holíčska 50, 85105 Bratislava-Petržalka",
+        "pocet_ziakov": 552,
+        "pocet_ucitelov": 38,
+        "kapacita": 190,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.1026347,
+          48.1090709
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000884,
+        "nazov": "Materská škola - Bratislava, Iľjušinova",
+        "adresa": "Iľjušinova 1, 85101 Bratislava-Petržalka",
+        "pocet_ziakov": 157,
+        "pocet_ucitelov": 312,
+        "kapacita": 1560,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.1048198,
+          48.1124961
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000886,
+        "nazov": "Materská škola - Bratislava, Jankolova",
+        "adresa": "Jankolova 8, 85104 Bratislava-Petržalka",
+        "pocet_ziakov": 95,
+        "pocet_ucitelov": 312,
+        "kapacita": 1560,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.1273074,
+          48.1205794
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000897,
+        "nazov": "ZŠ - Bratislava, Lachova",
+        "adresa": "Lachova 1, 85103 Bratislava-Petržalka",
+        "pocet_ziakov": 555,
+        "pocet_ucitelov": 42,
+        "kapacita": 210,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.1184627,
+          48.123012
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000899,
+        "nazov": "Materská škola - Bratislava, Lachova",
+        "adresa": "Lachova 31, 85103 Bratislava-Petržalka",
+        "pocet_ziakov": 102,
+        "pocet_ucitelov": 312,
+        "kapacita": 1560,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.1184527,
+          48.1242415
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000903,
+        "nazov": "Materská škola - Bratislava, Lietavská",
+        "adresa": "Lietavská 1, 85106 Bratislava-Petržalka",
+        "pocet_ziakov": 190,
+        "pocet_ucitelov": 312,
+        "kapacita": 1560,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.1061504,
+          48.0996395
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000907,
+        "nazov": "Materská škola - Bratislava, Macharova",
+        "adresa": "Macharova 1, 85101 Bratislava-Petržalka",
+        "pocet_ziakov": 78,
+        "pocet_ucitelov": 312,
+        "kapacita": 1560,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.1074745,
+          48.1279898
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000910,
+        "nazov": "ZŠ - Bratislava, Nobelovo nám.",
+        "adresa": "Nobelovo námestie 6, 85101 Bratislava-Petržalka",
+        "pocet_ziakov": 626,
+        "pocet_ucitelov": 42,
+        "kapacita": 210,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.1007166,
+          48.1287523
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000919,
+        "nazov": "ZŠ - Bratislava, Pankúchova",
+        "adresa": "Pankúchova 4, 85104 Bratislava-Petržalka",
+        "pocet_ziakov": 738,
+        "pocet_ucitelov": 48,
+        "kapacita": 240,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.1251119,
+          48.1238638
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000922,
+        "nazov": "Materská škola - Bratislava, Pifflova",
+        "adresa": "Pifflova 10, 85101 Bratislava-Petržalka",
+        "pocet_ziakov": 161,
+        "pocet_ucitelov": 312,
+        "kapacita": 1560,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.108805,
+          48.1265782
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000926,
+        "nazov": "ZŠ - Bratislava, Prokofievova",
+        "adresa": "Prokofievova 5, 85101 Bratislava-Petržalka",
+        "pocet_ziakov": 402,
+        "pocet_ucitelov": 45,
+        "kapacita": 225,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.1009576,
+          48.1159751
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000928,
+        "nazov": "Materská škola - Bratislava, Röntgenova",
+        "adresa": "Röntgenova 16, 85101 Bratislava-Petržalka",
+        "pocet_ziakov": 155,
+        "pocet_ucitelov": 312,
+        "kapacita": 1560,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.1023268,
+          48.1276834
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000930,
+        "nazov": "Materská škola - Bratislava, Rovniankova",
+        "adresa": "Rovniankova 8, 85102 Bratislava-Petržalka",
+        "pocet_ziakov": 92,
+        "pocet_ucitelov": 312,
+        "kapacita": 1560,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.1104063,
+          48.1159717
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000933,
+        "nazov": "Materská škola - Bratislava, Strečnianska",
+        "adresa": "Strečnianska 2, 85105 Bratislava-Petržalka",
+        "pocet_ziakov": 144,
+        "pocet_ucitelov": 312,
+        "kapacita": 1560,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.1037934,
+          48.1053521
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000939,
+        "nazov": "Materská škola - Bratislava, Ševčenkova",
+        "adresa": "Ševčenkova 35, 85101 Bratislava-Petržalka",
+        "pocet_ziakov": 149,
+        "pocet_ucitelov": 312,
+        "kapacita": 1560,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.1016035,
+          48.1186014
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000941,
+        "nazov": "Materská škola - Bratislava, Šustekova",
+        "adresa": "Šustekova 33, 85104 Bratislava-Petržalka",
+        "pocet_ziakov": 110,
+        "pocet_ucitelov": 312,
+        "kapacita": 1560,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.1268804,
+          48.1282132
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000953,
+        "nazov": "ZŠ - Bratislava, Tupolevova",
+        "adresa": "Tupolevova 20, 85101 Bratislava-Petržalka",
+        "pocet_ziakov": 749,
+        "pocet_ucitelov": 50,
+        "kapacita": 250,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.1040658,
+          48.1135966
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000956,
+        "nazov": "ZŠ - Bratislava, Turnianska",
+        "adresa": "Turnianska 10, 85107 Bratislava-Petržalka",
+        "pocet_ziakov": 815,
+        "pocet_ucitelov": 64,
+        "kapacita": 320,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.1148012,
+          48.0964857
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100000959,
+        "nazov": "Materská škola - Bratislava, Turnianska",
+        "adresa": "Turnianska 6, 85107 Bratislava-Petržalka",
+        "pocet_ziakov": 188,
+        "pocet_ucitelov": 312,
+        "kapacita": 1560,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.1127907,
+          48.0961312
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100001001,
+        "nazov": "EP-MŠ pri ZŠ - Bratislava, Kovácsova",
+        "adresa": "Kovácsova 465, 85110 Bratislava-Rusovce",
+        "pocet_ziakov": 96,
+        "pocet_ucitelov": 17,
+        "kapacita": 85,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.1461537,
+          48.0514144
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100001005,
+        "nazov": "ZŠ s MŠ - Bratislava, Vývojová",
+        "adresa": "Vývojová 228, 85110 Bratislava-Rusovce",
+        "pocet_ziakov": 431,
+        "pocet_ucitelov": 29,
+        "kapacita": 145,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.1420699,
+          48.0554944
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100016896,
+        "nazov": "Materská škola - Bratislava, Nobelovo nám.",
+        "adresa": "Nobelovo námestie 6, 85101 Bratislava-Petržalka",
+        "pocet_ziakov": 42,
+        "pocet_ucitelov": 312,
+        "kapacita": 1560,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.1007166,
+          48.1287523
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100016897,
+        "nazov": "Materská škola - Bratislava, Tupolevova",
+        "adresa": "Tupolevova 20, 85101 Bratislava-Petržalka",
+        "pocet_ziakov": 75,
+        "pocet_ucitelov": 312,
+        "kapacita": 1560,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.1040658,
+          48.1135966
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100017251,
+        "nazov": "EP-materská škola - Bratislava, Pavla Horova",
+        "adresa": "Pavla Horova 16, 84108 Bratislava-Dev. Nová Ves",
+        "pocet_ziakov": 0,
+        "pocet_ucitelov": 39,
+        "kapacita": 195,
+        "geocoded": false
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100017263,
+        "nazov": "Materská škola - Bratislava, Kalinčiakova",
+        "adresa": "Kalinčiakova 12, 83104 Bratislava-Nové Mesto",
+        "pocet_ziakov": 78,
+        "pocet_ucitelov": 13,
+        "kapacita": 65,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.1382344,
+          48.161986
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100017341,
+        "nazov": "Materská škola - Bratislava, Gessayova",
+        "adresa": "Gessayova 2, 85103 Bratislava-Petržalka",
+        "pocet_ziakov": 40,
+        "pocet_ucitelov": 312,
+        "kapacita": 1560,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.1157943,
+          48.1203029
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100017698,
+        "nazov": "ZŠ s MŠ - Bratislava, Kalinčiakova",
+        "adresa": "Kalinčiakova 12, 83104 Bratislava-Nové Mesto",
+        "pocet_ziakov": 500,
+        "pocet_ucitelov": 35,
+        "kapacita": 175,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.1382344,
+          48.161986
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100017795,
+        "nazov": "EP-Materská škola - Bratislava, Vietnamská",
+        "adresa": "Vietnamská 13, 82104 Bratislava-Ružinov",
+        "pocet_ziakov": 0,
+        "pocet_ucitelov": 24,
+        "kapacita": 120,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.1699201,
+          48.1697596
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100018153,
+        "nazov": "Materská škola - Bratislava, Fedákova",
+        "adresa": "Fedákova 1, 84102 Bratislava-Dúbravka",
+        "pocet_ziakov": 91,
+        "pocet_ucitelov": 98,
+        "kapacita": 490,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.034026,
+          48.1905494
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100018358,
+        "nazov": "Materská škola - Bratislava, Vyšehradská",
+        "adresa": "Vyšehradská 17, 85106 Bratislava-Petržalka",
+        "pocet_ziakov": 141,
+        "pocet_ucitelov": 312,
+        "kapacita": 1560,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.1043724,
+          48.0973206
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100018422,
+        "nazov": "EP-MŠ - Bratislava, Hargašova",
+        "adresa": "Hargašova 7, 84106 Bratislava-Záh. Bystrica",
+        "pocet_ziakov": 216,
+        "pocet_ucitelov": 32,
+        "kapacita": 160,
+        "geocoded": false
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100018514,
+        "nazov": "Materská škola - Bratislava, Bullova",
+        "adresa": "Bullova 2, 84101 Bratislava-Dúbravka",
+        "pocet_ziakov": 91,
+        "pocet_ucitelov": 98,
+        "kapacita": 490,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.0493392,
+          48.1801234
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100018683,
+        "nazov": "Materská škola - Óvoda - Bratislava, Komárovská",
+        "adresa": "Komárovská 58, 82106 Bratislava-Podunajské Bis",
+        "pocet_ziakov": 55,
+        "pocet_ucitelov": 7,
+        "kapacita": 35,
+        "geocoded": false
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100018711,
+        "nazov": "ZŠ s MŠ - Bratislava, Dubová",
+        "adresa": "Dubová 1, 81104 Bratislava-Staré Mesto",
+        "pocet_ziakov": 450,
+        "pocet_ucitelov": 34,
+        "kapacita": 170,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.082416,
+          48.165056
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100018714,
+        "nazov": "EP - MŠ pri ZŠ - Bratislava, Brnianska",
+        "adresa": "Brnianska 47, 81104 Bratislava-Staré Mesto",
+        "pocet_ziakov": 37,
+        "pocet_ucitelov": 11,
+        "kapacita": 55,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.0824404,
+          48.165047
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100018840,
+        "nazov": "ZŠ s MŠ - Bratislava, Borodáčova",
+        "adresa": "Borodáčova 2, 82103 Bratislava-Ružinov",
+        "pocet_ziakov": 481,
+        "pocet_ucitelov": 32,
+        "kapacita": 160,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.1736538,
+          48.1535447
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100018841,
+        "nazov": "MŠ pri ZŠ - Bratislava, Borodáčova",
+        "adresa": "Borodáčova 2, 82103 Bratislava-Ružinov",
+        "pocet_ziakov": 72,
+        "pocet_ucitelov": 18,
+        "kapacita": 90,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.1736538,
+          48.1535447
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100018869,
+        "nazov": "EP - Materská škola - Bratislava, Banšelova",
+        "adresa": "Banšelova 4, 82104 Bratislava-Ružinov",
+        "pocet_ziakov": 0,
+        "pocet_ucitelov": 24,
+        "kapacita": 120,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.1669143,
+          48.1750559
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100018911,
+        "nazov": "SŠ-ZŠ - Bratislava, Ostredková",
+        "adresa": "Ostredková 10, 82102 Bratislava-Ružinov",
+        "pocet_ziakov": 148,
+        "pocet_ucitelov": 42,
+        "kapacita": 210,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.1700324,
+          48.1603035
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100018923,
+        "nazov": "Materská škola - Bratislava, Novohorská",
+        "adresa": "Novohorská 7487/1, 83106 Bratislava-Rača",
+        "pocet_ziakov": 81,
+        "pocet_ucitelov": 9,
+        "kapacita": 45,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.1449244,
+          48.2080836
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100018927,
+        "nazov": "SŠ-ZŠ - Bratislava, Pankúchova",
+        "adresa": "Pankúchova 6, 85104 Bratislava-Petržalka",
+        "pocet_ziakov": 279,
+        "pocet_ucitelov": 64,
+        "kapacita": 320,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.1263436,
+          48.123366
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100018969,
+        "nazov": "Materská škola - Bratislava, Bodvianska",
+        "adresa": "Bodvianska 4, 82107 Bratislava-Vrakuňa",
+        "pocet_ziakov": 148,
+        "pocet_ucitelov": 17,
+        "kapacita": 85,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.2083898,
+          48.1373576
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100019184,
+        "nazov": "EP-Materská škola - Bratislava, Šíravská",
+        "adresa": "Šíravská 8, 82107 Bratislava-Vrakuňa",
+        "pocet_ziakov": 0,
+        "pocet_ucitelov": 17,
+        "kapacita": 85,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.2061649,
+          48.1451124
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100019360,
+        "nazov": "EP - MŠ - Bratislava, Milana Šimečku",
+        "adresa": "Milana Šimečku 4, 84103 Bratislava-Lamač",
+        "pocet_ziakov": 0,
+        "pocet_ucitelov": 23,
+        "kapacita": 115,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.0251632,
+          48.2070803
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100019479,
+        "nazov": "EP - ZŠ - Bratislava, Tomášikova",
+        "adresa": "Tomášikova 4, 82129 Bratislava-Ružinov",
+        "pocet_ziakov": 0,
+        "pocet_ucitelov": 32,
+        "kapacita": 160,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.1656533,
+          48.1515607
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100019556,
+        "nazov": "Materská škola - Bratislava, Turnianska",
+        "adresa": "Turnianska 10, 85105 Bratislava-Petržalka",
+        "pocet_ziakov": 84,
+        "pocet_ucitelov": 312,
+        "kapacita": 1560,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.1148012,
+          48.0964857
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100019593,
+        "nazov": "ZŠ - Bratislava, Plickova",
+        "adresa": "Plickova 9, 83106 Bratislava-Rača",
+        "pocet_ziakov": 327,
+        "pocet_ucitelov": 21,
+        "kapacita": 105,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.1491132,
+          48.2104427
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100019655,
+        "nazov": "Mater. škola - Bratislava, Cédrová",
+        "adresa": "Cédrová ulica 6, 85110 Bratislava-Čunovo",
+        "pocet_ziakov": 72,
+        "pocet_ucitelov": 11,
+        "kapacita": 55,
+        "geocoded": false
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100019736,
+        "nazov": "Mater. škola - Bratislava, Fedinova",
+        "adresa": "Fedinova 7, 85101 Bratislava-Petržalka",
+        "pocet_ziakov": 84,
+        "pocet_ucitelov": 312,
+        "kapacita": 1560,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.1029973,
+          48.1181124
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100019825,
+        "nazov": "EP- MŠ - Bratislava, Tomášikova",
+        "adresa": "Tomášikova 25, 82101 Bratislava-Ružinov",
+        "pocet_ziakov": 0,
+        "pocet_ucitelov": 31,
+        "kapacita": 155,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.150705,
+          48.1640422
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100019828,
+        "nazov": "MŠ - Bratislava, Fialová",
+        "adresa": "Fialová 12, 85107 Bratislava-Petržalka",
+        "pocet_ziakov": 69,
+        "pocet_ucitelov": 312,
+        "kapacita": 1560,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.1268135,
+          48.0898939
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100019873,
+        "nazov": "EP MŠ - Bratislava, Hraničná",
+        "adresa": "Hraničná 22, 82105 Bratislava-Ružinov",
+        "pocet_ziakov": 0,
+        "pocet_ucitelov": 17,
+        "kapacita": 85,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.1604345,
+          48.1438046
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100019978,
+        "nazov": "EP MŠ - Bratislava, M.Marečka",
+        "adresa": "M. Marečka 10, 84108 Bratislava-Dev. Nová Ves",
+        "pocet_ziakov": 0,
+        "pocet_ucitelov": 34,
+        "kapacita": 170,
+        "geocoded": false
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100019979,
+        "nazov": "MŠ - Bratislava, Ivanská c.32E",
+        "adresa": "Ivanská cesta 32E, 82104 Bratislava-Ružinov",
+        "pocet_ziakov": 56,
+        "pocet_ucitelov": 6,
+        "kapacita": 30,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.1929472,
+          48.1745231
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100020006,
+        "nazov": "EP - MŠ - Bratislava,  Františka Kubu",
+        "adresa": "Ulica Františka Kubu 6, 83106 Bratislava-Rača",
+        "pocet_ziakov": 0,
+        "pocet_ucitelov": 13,
+        "kapacita": 65,
+        "geocoded": false
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100020283,
+        "nazov": "MŠ - MOSR - Bratislava, Nám.generála Viesta",
+        "adresa": "Námestie generála Viesta, 83103 Bratislava-Nové Mesto",
+        "pocet_ziakov": 26,
+        "pocet_ucitelov": 7,
+        "kapacita": 35,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.1301473,
+          48.1652643
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100020407,
+        "nazov": "EP - Bratislava, Trnková",
+        "adresa": "Trnková 2, 85110 Bratislava-Jarovce",
+        "pocet_ziakov": 106,
+        "pocet_ucitelov": 21,
+        "kapacita": 105,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.1111033,
+          48.0643331
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100020446,
+        "nazov": "MŠ - Bratislava, Kadnárova",
+        "adresa": "Kadnárova 69, 83151 Bratislava-Rača",
+        "pocet_ziakov": 34,
+        "pocet_ucitelov": 4,
+        "kapacita": 20,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.145057,
+          48.203358
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100020621,
+        "nazov": "EP - ZŠ s MŠ - Bratislava, Odborárska 14271/2A",
+        "adresa": "Odborárska 14271/2A, 83102 Bratislava-Nové Mesto",
+        "pocet_ziakov": 0,
+        "pocet_ucitelov": 14,
+        "kapacita": 70,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.1333568,
+          48.1807634
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": 100020625,
+        "nazov": "EP - ZŠ s MŠ - Bratislava, Teplická 2397/5B",
+        "adresa": "Teplická 2397/5B, 83102 Bratislava-Nové Mesto",
+        "pocet_ziakov": 0,
+        "pocet_ucitelov": 28,
+        "kapacita": 140,
+        "geocoded": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.1251619,
+          48.1730699
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "eduid": null,
+        "nazov": null,
+        "adresa": "undefined, undefined",
+        "pocet_ziakov": 0,
+        "pocet_ucitelov": 0,
+        "kapacita": 0,
+        "geocoded": false
+      },
+      "geometry": null
+    }
+  ]
+}

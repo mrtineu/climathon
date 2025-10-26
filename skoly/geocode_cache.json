@@ -1,0 +1,749 @@
+{
+  "Beskydská 7, 81105 Bratislava-Staré Mesto": [
+    17.1148362,
+    48.1574023
+  ],
+  "Búdková 21, 81104 Bratislava-Staré Mesto": [
+    17.0889777,
+    48.1549801
+  ],
+  "Dunajská 13, 81484 Bratislava-Staré Mesto": [
+    17.1168321,
+    48.1453773
+  ],
+  "Ferienčíkova 12, 81108 Bratislava-Staré Mesto": [
+    17.1204836,
+    48.1466673
+  ],
+  "Gorazdova 6, 81104 Bratislava-Staré Mesto": [
+    17.0986354,
+    48.1582306
+  ],
+  "Grösslingová 48, 81109 Bratislava-Staré Mesto": [
+    17.1217139,
+    48.1449631
+  ],
+  "Heydukova 25, 81102 Bratislava-Staré Mesto": [
+    17.1134407,
+    48.1477724
+  ],
+  "Hlboká cesta 4, 81104 Bratislava-Staré Mesto": [
+    17.1031794,
+    48.1559281
+  ],
+  "Javorinská 9, 81107 Bratislava-Staré Mesto": [
+    17.0916983,
+    48.1487725
+  ],
+  "Jelenia 16, 81105 Bratislava-Staré Mesto": [
+    17.1122382,
+    48.1575491
+  ],
+  "Karadžičova 51, 81107 Bratislava-Staré Mesto": [
+    17.1250325,
+    48.15437
+  ],
+  "Kuzmányho 9, 81106 Bratislava-Staré Mesto": [
+    17.1035507,
+    48.1497008
+  ],
+  "Malá 6, 81102 Bratislava-Staré Mesto": [
+    17.0786754,
+    48.1467263
+  ],
+  "Mudroňova 83, 81103 Bratislava-Staré Mesto": [
+    17.0907224,
+    48.1507947
+  ],
+  "Podjavorinskej 1, 81101 Bratislava-Staré Mesto": [
+    17.100714,
+    48.1459727
+  ],
+  "Škarniclova 1, 81101 Bratislava-Staré Mesto": [
+    17.0992587,
+    48.1448131
+  ],
+  "Špitálska 49, 81108 Bratislava-Staré Mesto": [
+    17.1166524,
+    48.1488944
+  ],
+  "Šulekova 35, 81103 Bratislava-Staré Mesto": [
+    17.0923977,
+    48.1518755
+  ],
+  "Tabaková 10, 81107 Bratislava-Staré Mesto": [
+    17.1167682,
+    48.1563431
+  ],
+  "Timravina 6, 81106 Bratislava-Staré Mesto": [
+    17.0995553,
+    48.1509265
+  ],
+  "Ulica 29. augusta 6, 81107 Bratislava-Staré Mesto": null,
+  "Vazovova 16, 81107 Bratislava-Staré Mesto": [
+    17.1211189,
+    48.1536293
+  ],
+  "Vazovova 4, 81107 Bratislava-Staré Mesto": [
+    17.1170792,
+    48.1539079
+  ],
+  "Dudvážska 5099/4, 82106 Bratislava-Podunajské Bis": null,
+  "Estónska 5209/7, 82106 Bratislava-Podunajské Bis": null,
+  "Latorická 5115/2, 82106 Bratislava-Podunajské Bis": null,
+  "Podzáhradná 10063/1, 82106 Bratislava-Podunajské Bis": null,
+  "Bieloruská 1, 82106 Bratislava-Podunajské Bis": null,
+  "Biskupická 21, 82106 Bratislava-Podunajské Bis": null,
+  "Estónska 5207/3, 82106 Bratislava-Podunajské Bis": null,
+  "Linzbothova 9847/18, 82106 Bratislava-Podunajské Bis": null,
+  "Podzáhradná 51, 82107 Bratislava-Podunajské Bis": null,
+  "Staromlynská 51, 82106 Bratislava-Podunajské Bis": null,
+  "Vetvárska 7, 82106 Bratislava-Podunajské Bis": null,
+  "Astrová 5, 82101 Bratislava-Ružinov": [
+    17.1587115,
+    48.1556039
+  ],
+  "Bancíkovej 2, 82103 Bratislava-Ružinov": [
+    17.1744516,
+    48.1528978
+  ],
+  "Budovateľská 10, 82108 Bratislava-Ružinov": [
+    17.1269447,
+    48.1489163
+  ],
+  "Drieňová 16, 82103 Bratislava-Ružinov": [
+    17.1517138,
+    48.1595832
+  ],
+  "Exnárova 6, 82103 Bratislava-Ružinov": [
+    17.1686349,
+    48.1565213
+  ],
+  "Gemerská 4, 82108 Bratislava-Ružinov": [
+    17.1362037,
+    48.1505821
+  ],
+  "Haburská 4, 82103 Bratislava-Ružinov": [
+    17.1512882,
+    48.1622321
+  ],
+  "Haburská 6, 82101 Bratislava-Ružinov": [
+    17.1530978,
+    48.1623927
+  ],
+  "Košická, 82109 Bratislava-Ružinov": [
+    17.1326299,
+    48.1462555
+  ],
+  "Kulíškova 8, 82108 Bratislava-Ružinov": [
+    17.130904,
+    48.1513647
+  ],
+  "Medzilaborecká 11, 82101 Bratislava-Ružinov": [
+    17.1575111,
+    48.1603061
+  ],
+  "Medzilaborecká 4, 82103 Bratislava-Ružinov": [
+    17.1583807,
+    48.1595604
+  ],
+  "Mierová 46, 82105 Bratislava-Ružinov": [
+    17.1636329,
+    48.1484398
+  ],
+  "Miletičova 37, 82109 Bratislava-Ružinov": [
+    17.1411616,
+    48.150386
+  ],
+  "Nevädzová 12, 82101 Bratislava-Ružinov": [
+    17.1621602,
+    48.152282
+  ],
+  "Nevädzová 2, 82101 Bratislava-Ružinov": [
+    17.1548615,
+    48.1518306
+  ],
+  "Novohradská 3, 82109 Bratislava-Ružinov": [
+    17.134489,
+    48.1459056
+  ],
+  "Ostredková 14, 82102 Bratislava-Ružinov": [
+    17.171044,
+    48.1608275
+  ],
+  "Palkovičova 11/A, 82108 Bratislava-Ružinov": [
+    17.1384478,
+    48.1579117
+  ],
+  "Piesočná 2, 82104 Bratislava-Ružinov": [
+    17.1709862,
+    48.1660976
+  ],
+  "Pivonková 9, 82101 Bratislava-Ružinov": [
+    17.152269,
+    48.1526013
+  ],
+  "Prešovská 28, 82108 Bratislava-Ružinov": [
+    17.1391065,
+    48.1574185
+  ],
+  "Rádiová 52, 82104 Bratislava-Ružinov": [
+    17.1658627,
+    48.1745827
+  ],
+  "Ružová dolina 29, 82109 Bratislava-Ružinov": [
+    17.1435648,
+    48.1503467
+  ],
+  "Stálicová 2, 82102 Bratislava-Ružinov": [
+    17.1639309,
+    48.1628212
+  ],
+  "Šalviová 5, 82101 Bratislava-Ružinov": [
+    17.159814,
+    48.1533354
+  ],
+  "Šťastná 26, 82705 Bratislava-Ružinov": [
+    17.1741879,
+    48.1460284
+  ],
+  "Tekovská 7-9, 82108 Bratislava-Ružinov": [
+    17.1343692,
+    48.1473759
+  ],
+  "Velehradská 24, 82108 Bratislava-Ružinov": [
+    17.1322313,
+    48.1502051
+  ],
+  "Vrútocká 58, 82104 Bratislava-Ružinov": [
+    17.1691889,
+    48.171078
+  ],
+  "Západná 2, 82104 Bratislava-Ružinov": [
+    17.1673073,
+    48.1592231
+  ],
+  "Hnilecká 2, 82107 Bratislava-Vrakuňa": [
+    17.21255,
+    48.140479
+  ],
+  "Kaméliová 10, 82107 Bratislava-Vrakuňa": [
+    17.2056917,
+    48.1387228
+  ],
+  "Kríková 20, 82107 Bratislava-Vrakuňa": [
+    17.208117,
+    48.143103
+  ],
+  "Rajčianska 3, 82107 Bratislava-Vrakuňa": [
+    17.2104973,
+    48.138965
+  ],
+  "Železničná 14, 82107 Bratislava-Vrakuňa": [
+    17.2087973,
+    48.1459427
+  ],
+  "Žitavská 1, 82107 Bratislava-Vrakuňa": [
+    17.2105446,
+    48.1415435
+  ],
+  "Cádrova 15, 83101 Bratislava-Nové Mesto": [
+    17.1001986,
+    48.1645321
+  ],
+  "Cádrova 23, 83101 Bratislava-Nové Mesto": [
+    17.1002412,
+    48.1641965
+  ],
+  "Česká 10, 83103 Bratislava-Nové Mesto": [
+    17.1282398,
+    48.1629482
+  ],
+  "Jeséniova 54, 83101 Bratislava-Nové Mesto": [
+    17.1029422,
+    48.1716145
+  ],
+  "Jeséniova 61, 83101 Bratislava-Nové Mesto": [
+    17.1014647,
+    48.1710212
+  ],
+  "Legerského 18, 83102 Bratislava-Nové Mesto": [
+    17.1218162,
+    48.1655396
+  ],
+  "Letná 7, 83103 Bratislava-Nové Mesto": [
+    17.1312233,
+    48.1711709
+  ],
+  "Na Revíne 14, 83101 Bratislava-Nové Mesto": [
+    17.0956789,
+    48.1678928
+  ],
+  "Odborárska 2, 83102 Bratislava-Nové Mesto": [
+    17.1332932,
+    48.181419
+  ],
+  "Osadná 5, 83103 Bratislava-Nové Mesto": [
+    17.1300232,
+    48.1623228
+  ],
+  "Pionierska 12/A, 83102 Bratislava-Nové Mesto": [
+    17.1195207,
+    48.1628083
+  ],
+  "Rešetkova 6, 83103 Bratislava-Nové Mesto": [
+    17.1303195,
+    48.1639171
+  ],
+  "Riazanská 75, 83103 Bratislava-Nové Mesto": [
+    17.1316248,
+    48.1717075
+  ],
+  "Sibírska 39, 83102 Bratislava-Nové Mesto": [
+    17.1221698,
+    48.1644731
+  ],
+  "Šancová 65, 83104 Bratislava-Nové Mesto": [
+    17.1229494,
+    48.1589508
+  ],
+  "Šuňavcova 13, 83102 Bratislava-Nové Mesto": [
+    17.1204058,
+    48.16385
+  ],
+  "Teplická 5, 83102 Bratislava-Nové Mesto": [
+    17.1256144,
+    48.1733679
+  ],
+  "Za kasárňou 2, 83103 Bratislava-Nové Mesto": [
+    17.1354719,
+    48.167879
+  ],
+  "Barónka 17, 83106 Bratislava-Rača": [
+    17.1479477,
+    48.2097034
+  ],
+  "Cyprichova 74, 83154 Bratislava-Rača": [
+    17.1460672,
+    48.198878
+  ],
+  "Gelnická 34, 83106 Bratislava-Rača": [
+    17.1543578,
+    48.2137092
+  ],
+  "Hubeného 25, 83153 Bratislava-Rača": [
+    17.1447962,
+    48.2003287
+  ],
+  "Hubeného 25, 83154 Bratislava-Rača": [
+    17.1447962,
+    48.2003287
+  ],
+  "Plickova 16, 83106 Bratislava-Rača": [
+    17.1502311,
+    48.2101252
+  ],
+  "Pri Šajbách 22A, 83106 Bratislava-Rača": [
+    17.1615458,
+    48.2022033
+  ],
+  "Tbiliská 2, 83106 Bratislava-Rača": [
+    17.1593988,
+    48.21385
+  ],
+  "Tbiliská 4, 83106 Bratislava-Rača": [
+    17.1618043,
+    48.2150405
+  ],
+  "Koniarkova 9, 83107 Bratislava-Vajnory": [
+    17.2043383,
+    48.2081161
+  ],
+  "Osloboditeľská 1, 83107 Bratislava-Vajnory": [
+    17.2040953,
+    48.2048593
+  ],
+  "Ivana Bukovčana 1, 84108 Bratislava-Dev. Nová Ves": null,
+  "Jána Smreka 8, 84108 Bratislava-Dev. Nová Ves": null,
+  "Milana Marečka 16, 84108 Bratislava-Dev. Nová Ves": null,
+  "Kremeľská 36, 84110 Bratislava-Devín": [
+    16.9864421,
+    48.1737004
+  ],
+  "Ivana Bukovčana 3, 84108 Bratislava-Dev. Nová Ves": null,
+  "Milana Marečka 20, 84108 Bratislava-Dev. Nová Ves": null,
+  "Pavla Horova 16, 84108 Bratislava-Dev. Nová Ves": null,
+  "Pavla Horova 3, 84108 Bratislava-Dev. Nová Ves": null,
+  "Bazovského 4, 84101 Bratislava-Dúbravka": [
+    17.0426457,
+    48.1831399
+  ],
+  "Beňovského 1, 84101 Bratislava-Dúbravka": [
+    17.0490067,
+    48.1812326
+  ],
+  "Cabanova 44, 84102 Bratislava-Dúbravka": [
+    17.026382,
+    48.1948136
+  ],
+  "Damborského 3, 84101 Bratislava-Dúbravka": [
+    17.0470254,
+    48.180161
+  ],
+  "Galbavého 5, 84101 Bratislava-Dúbravka": [
+    17.0368983,
+    48.1836158
+  ],
+  "Nejedlého 8, 84102 Bratislava-Dúbravka": [
+    17.0371006,
+    48.1933225
+  ],
+  "Ožvoldíkova 15, 84102 Bratislava-Dúbravka": [
+    17.0313702,
+    48.1927441
+  ],
+  "Pri kríži 11, 84102 Bratislava-Dúbravka": [
+    17.0292357,
+    48.1934952
+  ],
+  "Pri kríži 2, 84102 Bratislava-Dúbravka": [
+    17.0278613,
+    48.1931797
+  ],
+  "Sekurisova 10, 84102 Bratislava-Dúbravka": [
+    17.0381646,
+    48.192062
+  ],
+  "Sokolíkova 2, 84101 Bratislava-Dúbravka": [
+    17.0383448,
+    48.1810985
+  ],
+  "Švantnerova 1, 84102 Bratislava-Dúbravka": [
+    17.0396586,
+    48.1812138
+  ],
+  "Ušiakova 1, 84101 Bratislava-Dúbravka": [
+    17.0392884,
+    48.1899051
+  ],
+  "Adámiho 11, 84105 Bratislava-Karlova Ves": [
+    17.0564834,
+    48.1520453
+  ],
+  "Borská 4, 84104 Bratislava-Karlova Ves": [
+    17.0501742,
+    48.1622341
+  ],
+  "Farduszova 10, 84105 Bratislava-Karlova Ves": null,
+  "Karloveská 61, 84104 Bratislava-Karlova Ves": [
+    17.046598,
+    48.1634719
+  ],
+  "Kolískova 14, 84105 Bratislava-Karlova Ves": [
+    17.0549213,
+    48.1509546
+  ],
+  "Ladislava Sáru 3, 84104 Bratislava-Karlova Ves": [
+    17.0597831,
+    48.1510684
+  ],
+  "Ľudovíta Fullu 12, 84105 Bratislava-Karlova Ves": [
+    17.0514435,
+    48.1536763
+  ],
+  "Majerníkova 11, 84105 Bratislava-Karlova Ves": [
+    17.0467148,
+    48.1514801
+  ],
+  "Majerníkova 60, 84105 Bratislava-Karlova Ves": [
+    17.0468859,
+    48.1552432
+  ],
+  "Majerníkova 62, 84105 Bratislava-Karlova Ves": [
+    17.0466129,
+    48.1550565
+  ],
+  "Pod Rovnicami 1, 84104 Bratislava-Karlova Ves": [
+    17.0585702,
+    48.1556235
+  ],
+  "Suchohradská 3, 84104 Bratislava-Karlova Ves": [
+    17.0494242,
+    48.1596207
+  ],
+  "Tilgnerova 14, 84105 Bratislava-Karlova Ves": [
+    17.056587,
+    48.1551281
+  ],
+  "Heyrovského 4, 84103 Bratislava-Lamač": [
+    17.0481895,
+    48.1948846
+  ],
+  "Malokarpatské nám. 1, 84103 Bratislava-Lamač": [
+    17.0511265,
+    48.1952868
+  ],
+  "Malokarpatské nám. 6, 84103 Bratislava-Lamač": [
+    17.0541087,
+    48.1942983
+  ],
+  "Hargašova 5, 84106 Bratislava-Záh. Bystrica": null,
+  "Hraničiarska 101, 85110 Bratislava-Čunovo": [
+    17.2007148,
+    48.0326446
+  ],
+  "Trnková 1, 85110 Bratislava-Jarovce": [
+    17.1101239,
+    48.0643467
+  ],
+  "Trnková 4, 85110 Bratislava-Jarovce": [
+    17.1101161,
+    48.0648242
+  ],
+  "Bohrova 1, 85101 Bratislava-Petržalka": [
+    17.0973505,
+    48.1301998
+  ],
+  "Bradáčova 4, 85102 Bratislava-Petržalka": [
+    17.1153694,
+    48.1137085
+  ],
+  "Budatínska 61, 85106 Bratislava-Petržalka": [
+    17.1021335,
+    48.1033242
+  ],
+  "Bulíkova 25, 85104 Bratislava-Petržalka": [
+    17.1291938,
+    48.125803
+  ],
+  "Bzovícka 6, 85107 Bratislava-Petržalka": [
+    17.1174271,
+    48.0982594
+  ],
+  "Černyševského 8, 85101 Bratislava-Petržalka": [
+    17.1095094,
+    48.1293276
+  ],
+  "Dudova 2, 85102 Bratislava-Petržalka": [
+    17.1184962,
+    48.1150134
+  ],
+  "Gessayova 2, 85103 Bratislava-Petržalka": [
+    17.1157943,
+    48.1203029
+  ],
+  "Gessayova 31, 85103 Bratislava-Petržalka": [
+    17.1126735,
+    48.1197977
+  ],
+  "Haanova 9, 85104 Bratislava-Petržalka": [
+    17.122323,
+    48.1216535
+  ],
+  "Holíčska 30, 85105 Bratislava-Petržalka": [
+    17.1036397,
+    48.1099366
+  ],
+  "Holíčska 50, 85105 Bratislava-Petržalka": [
+    17.1026347,
+    48.1090709
+  ],
+  "Iľjušinova 1, 85101 Bratislava-Petržalka": [
+    17.1048198,
+    48.1124961
+  ],
+  "Jankolova 8, 85104 Bratislava-Petržalka": [
+    17.1273074,
+    48.1205794
+  ],
+  "Lachova 1, 85103 Bratislava-Petržalka": [
+    17.1184627,
+    48.123012
+  ],
+  "Lachova 31, 85103 Bratislava-Petržalka": [
+    17.1184527,
+    48.1242415
+  ],
+  "Lietavská 1, 85106 Bratislava-Petržalka": [
+    17.1061504,
+    48.0996395
+  ],
+  "Macharova 1, 85101 Bratislava-Petržalka": [
+    17.1074745,
+    48.1279898
+  ],
+  "Nobelovo námestie 6, 85101 Bratislava-Petržalka": [
+    17.1007166,
+    48.1287523
+  ],
+  "Pankúchova 4, 85104 Bratislava-Petržalka": [
+    17.1251119,
+    48.1238638
+  ],
+  "Pifflova 10, 85101 Bratislava-Petržalka": [
+    17.108805,
+    48.1265782
+  ],
+  "Prokofievova 5, 85101 Bratislava-Petržalka": [
+    17.1009576,
+    48.1159751
+  ],
+  "Röntgenova 16, 85101 Bratislava-Petržalka": [
+    17.1023268,
+    48.1276834
+  ],
+  "Rovniankova 8, 85102 Bratislava-Petržalka": [
+    17.1104063,
+    48.1159717
+  ],
+  "Strečnianska 2, 85105 Bratislava-Petržalka": [
+    17.1037934,
+    48.1053521
+  ],
+  "Ševčenkova 35, 85101 Bratislava-Petržalka": [
+    17.1016035,
+    48.1186014
+  ],
+  "Šustekova 33, 85104 Bratislava-Petržalka": [
+    17.1268804,
+    48.1282132
+  ],
+  "Tupolevova 20, 85101 Bratislava-Petržalka": [
+    17.1040658,
+    48.1135966
+  ],
+  "Turnianska 10, 85107 Bratislava-Petržalka": [
+    17.1148012,
+    48.0964857
+  ],
+  "Turnianska 6, 85107 Bratislava-Petržalka": [
+    17.1127907,
+    48.0961312
+  ],
+  "Kovácsova 465, 85110 Bratislava-Rusovce": [
+    17.1461537,
+    48.0514144
+  ],
+  "Vývojová 228, 85110 Bratislava-Rusovce": [
+    17.1420699,
+    48.0554944
+  ],
+  "Kalinčiakova 12, 83104 Bratislava-Nové Mesto": [
+    17.1382344,
+    48.161986
+  ],
+  "Vietnamská 13, 82104 Bratislava-Ružinov": [
+    17.1699201,
+    48.1697596
+  ],
+  "Fedákova 1, 84102 Bratislava-Dúbravka": [
+    17.034026,
+    48.1905494
+  ],
+  "Vyšehradská 17, 85106 Bratislava-Petržalka": [
+    17.1043724,
+    48.0973206
+  ],
+  "Hargašova 7, 84106 Bratislava-Záh. Bystrica": null,
+  "Bullova 2, 84101 Bratislava-Dúbravka": [
+    17.0493392,
+    48.1801234
+  ],
+  "Komárovská 58, 82106 Bratislava-Podunajské Bis": null,
+  "Dubová 1, 81104 Bratislava-Staré Mesto": [
+    17.082416,
+    48.165056
+  ],
+  "Brnianska 47, 81104 Bratislava-Staré Mesto": [
+    17.0824404,
+    48.165047
+  ],
+  "Borodáčova 2, 82103 Bratislava-Ružinov": [
+    17.1736538,
+    48.1535447
+  ],
+  "Banšelova 4, 82104 Bratislava-Ružinov": [
+    17.1669143,
+    48.1750559
+  ],
+  "Ostredková 10, 82102 Bratislava-Ružinov": [
+    17.1700324,
+    48.1603035
+  ],
+  "Novohorská 7487/1, 83106 Bratislava-Rača": [
+    17.1449244,
+    48.2080836
+  ],
+  "Pankúchova 6, 85104 Bratislava-Petržalka": [
+    17.1263436,
+    48.123366
+  ],
+  "Bodvianska 4, 82107 Bratislava-Vrakuňa": [
+    17.2083898,
+    48.1373576
+  ],
+  "Šíravská 8, 82107 Bratislava-Vrakuňa": [
+    17.2061649,
+    48.1451124
+  ],
+  "Milana Šimečku 4, 84103 Bratislava-Lamač": [
+    17.0251632,
+    48.2070803
+  ],
+  "Tomášikova 4, 82129 Bratislava-Ružinov": [
+    17.1656533,
+    48.1515607
+  ],
+  "Turnianska 10, 85105 Bratislava-Petržalka": [
+    17.1148012,
+    48.0964857
+  ],
+  "Plickova 9, 83106 Bratislava-Rača": [
+    17.1491132,
+    48.2104427
+  ],
+  "Cédrová ulica 6, 85110 Bratislava-Čunovo": null,
+  "Fedinova 7, 85101 Bratislava-Petržalka": [
+    17.1029973,
+    48.1181124
+  ],
+  "Tomášikova 25, 82101 Bratislava-Ružinov": [
+    17.150705,
+    48.1640422
+  ],
+  "Fialová 12, 85107 Bratislava-Petržalka": [
+    17.1268135,
+    48.0898939
+  ],
+  "Hraničná 22, 82105 Bratislava-Ružinov": [
+    17.1604345,
+    48.1438046
+  ],
+  "M. Marečka 10, 84108 Bratislava-Dev. Nová Ves": null,
+  "Ivanská cesta 32E, 82104 Bratislava-Ružinov": [
+    17.1929472,
+    48.1745231
+  ],
+  "Ulica Františka Kubu 6, 83106 Bratislava-Rača": null,
+  "Námestie generála Viesta, 83103 Bratislava-Nové Mesto": [
+    17.1301473,
+    48.1652643
+  ],
+  "Trnková 2, 85110 Bratislava-Jarovce": [
+    17.1111033,
+    48.0643331
+  ],
+  "Kadnárova 69, 83151 Bratislava-Rača": [
+    17.145057,
+    48.203358
+  ],
+  "Odborárska 14271/2A, 83102 Bratislava-Nové Mesto": [
+    17.1333568,
+    48.1807634
+  ],
+  "Teplická 2397/5B, 83102 Bratislava-Nové Mesto": [
+    17.1251619,
+    48.1730699
+  ],
+  "undefined, undefined": null
+}

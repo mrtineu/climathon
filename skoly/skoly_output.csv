@@ -1,0 +1,219 @@
+eduid,nazov,adresa,pocet_ziakov,pocet_ucitelov,kapacita
+100000001,"Materská škola - Bratislava, Beskydská","Beskydská 7, 81105 Bratislava-Staré Mesto",37,89,445
+100000007,"Materská škola - Bratislava, Búdková","Búdková 21, 81104 Bratislava-Staré Mesto",53,89,445
+100000022,"ZŠ s VJM - Bratislava, Dunajská","Dunajská 13, 81484 Bratislava-Staré Mesto",259,43,215
+100000028,"Materská škola - Bratislava, Ferienčíkova","Ferienčíkova 12, 81108 Bratislava-Staré Mesto",36,89,445
+100000037,"Materská škola - Bratislava, Gorazdova","Gorazdova 6, 81104 Bratislava-Staré Mesto",119,89,445
+100000043,"Materská škola pri ZŠ - Bratislava, Grösslingová","Grösslingová 48, 81109 Bratislava-Staré Mesto",80,17,85
+100000045,"ZŠ s MŠ - Bratislava, Grösslingová","Grösslingová 48, 81109 Bratislava-Staré Mesto",529,34,170
+100000046,"Materská škola - Bratislava, Heydukova","Heydukova 25, 81102 Bratislava-Staré Mesto",81,89,445
+100000048,"ZŠ - Bratislava, Hlboká c.","Hlboká cesta 4, 81104 Bratislava-Staré Mesto",398,32,160
+100000052,"Materská škola - Bratislava, Javorinská","Javorinská 9, 81107 Bratislava-Staré Mesto",83,89,445
+100000055,"ZŠ - Bratislava, Jelenia","Jelenia 16, 81105 Bratislava-Staré Mesto",426,36,180
+100000066,"Materská škola - Bratislava, Karadžičova","Karadžičova 51, 81107 Bratislava-Staré Mesto",82,89,445
+100000072,"Materská škola - Bratislava, Kuzmányho","Kuzmányho 9, 81106 Bratislava-Staré Mesto",56,89,445
+100000075,"Materská škola - Bratislava, Malá","Malá 6, 81102 Bratislava-Staré Mesto",29,89,445
+100000083,"ZŠ - Bratislava, Mudroňova","Mudroňova 83, 81103 Bratislava-Staré Mesto",605,39,195
+100000111,"EP-ZŠ - Bratislava, Podjavorinskej","Podjavorinskej 1, 81101 Bratislava-Staré Mesto",0,33,165
+100000113,"EP-MŠ pri ZŠ - Bratislava, Podjavorinskej","Podjavorinskej 1, 81101 Bratislava-Staré Mesto",27,10,50
+100000118,"ZŠ s MŠ Milana Hodžu - Bratislava, Škarniclova","Škarniclova 1, 81101 Bratislava-Staré Mesto",415,33,165
+100000122,"Materská škola - Bratislava, Špitálska","Špitálska 49, 81108 Bratislava-Staré Mesto",37,89,445
+100000130,"Materská škola - Bratislava, Šulekova","Šulekova 35, 81103 Bratislava-Staré Mesto",119,12,60
+100000132,"Materská škola - Bratislava, Tabaková","Tabaková 10, 81107 Bratislava-Staré Mesto",61,89,445
+100000135,"Materská škola - Bratislava, Timravina","Timravina 6, 81106 Bratislava-Staré Mesto",73,8,40
+100000137,"Materská škola - Óvoda - Bratislava,  29.augusta","Ulica 29. augusta 6, 81107 Bratislava-Staré Mesto",68,89,445
+100000152,"Materská škola - Bratislava, Vazovova","Vazovova 16, 81107 Bratislava-Staré Mesto",61,89,445
+100000155,"ZŠ - Bratislava, Vazovova","Vazovova 4, 81107 Bratislava-Staré Mesto",746,55,275
+100000163,"EP - materská škola - Bratislava, Dudvážska","Dudvážska 5099/4, 82106 Bratislava-Podunajské Bis",0,39,195
+100000164,"EP - materská škola - Bratislava, Estónska","Estónska 5209/7, 82106 Bratislava-Podunajské Bis",0,29,145
+100000165,"EP - materská škola - Bratislava, Latorická","Latorická 5115/2, 82106 Bratislava-Podunajské Bis",0,39,195
+100000166,"EP - materská škola - Bratislava, Podzáhradná","Podzáhradná 10063/1, 82106 Bratislava-Podunajské Bis",0,29,145
+100000172,"ZŠ - Bratislava, Bieloruská","Bieloruská 1, 82106 Bratislava-Podunajské Bis",405,29,145
+100000177,"ZŠ - Bratislava, Biskupická","Biskupická 21, 82106 Bratislava-Podunajské Bis",232,20,100
+100000187,"Materská škola - Bratislava, Estónska","Estónska 5207/3, 82106 Bratislava-Podunajské Bis",290,29,145
+100000194,"Materská škola - Bratislava, Linzbothova","Linzbothova 9847/18, 82106 Bratislava-Podunajské Bis",404,39,195
+100000197,"ZŠ - Bratislava, Podzáhradná","Podzáhradná 51, 82107 Bratislava-Podunajské Bis",613,41,205
+100000199,"EP-MŠ pri ZŠ s VJM - Bratislava, Staromlynská","Staromlynská 51, 82106 Bratislava-Podunajské Bis",44,6,30
+100000201,"ZŠ s MŠ - VJM - Bratislava, Vetvárska","Vetvárska 7, 82106 Bratislava-Podunajské Bis",123,13,65
+100000203,"EP - materská škola - Bratislava, Astrová","Astrová 5, 82101 Bratislava-Ružinov",0,30,150
+100000216,"Materská škola - Bratislava, Bancíkovej","Bancíkovej 2, 82103 Bratislava-Ružinov",162,16,80
+100000224,"EP - materská škola - Bratislava, Budovateľská","Budovateľská 10, 82108 Bratislava-Ružinov",0,17,85
+100000228,"ZŠ - Bratislava, Drieňová","Drieňová 16, 82103 Bratislava-Ružinov",850,59,295
+100000236,"Materská škola - Bratislava, Exnárova","Exnárova 6, 82103 Bratislava-Ružinov",138,15,75
+100000240,"EP - materská škola - Bratislava, Gemerská","Gemerská 4, 82108 Bratislava-Ružinov",0,16,80
+100000245,"EP - materská škola - Bratislava, Haburská","Haburská 4, 82103 Bratislava-Ružinov",0,17,85
+100000246,"EP - materská škola - Bratislava, Haburská","Haburská 6, 82101 Bratislava-Ružinov",0,31,155
+100000269,"SŠ-ZŠ - Bratislava, Košická","Košická, 82109 Bratislava-Ružinov",218,96,480
+100000273,"ZŠ - Bratislava, Kulíškova","Kulíškova 8, 82108 Bratislava-Ružinov",431,30,150
+100000277,"ZŠ - Bratislava, Medzilaborecká","Medzilaborecká 11, 82101 Bratislava-Ružinov",582,45,225
+100000281,"Materská škola - Bratislava, Medzilaborecká","Medzilaborecká 4, 82103 Bratislava-Ružinov",169,17,85
+100000287,"ZŠ - Bratislava, Mierová","Mierová 46, 82105 Bratislava-Ružinov",552,41,205
+100000292,"Materská škola - Bratislava, Miletičova","Miletičova 37, 82109 Bratislava-Ružinov",165,16,80
+100000294,"EP - materská škola - Bratislava, Nevädzová","Nevädzová 12, 82101 Bratislava-Ružinov",0,30,150
+100000298,"ZŠ - Bratislava, Nevädzová","Nevädzová 2, 82101 Bratislava-Ružinov",769,48,240
+100000308,"SŠ-ZŠ(PYP) - Bratislava, Novohradská","Novohradská 3, 82109 Bratislava-Ružinov",104,96,480
+100000320,"ZŠ - Bratislava, Ostredková","Ostredková 14, 82102 Bratislava-Ružinov",960,70,350
+100000323,"EP - materská škola - Bratislava, Palkovičova 11/A","Palkovičova 11/A, 82108 Bratislava-Ružinov",0,20,100
+100000326,"Materská škola - Bratislava, Piesočná","Piesočná 2, 82104 Bratislava-Ružinov",241,24,120
+100000327,"Materská škola - Bratislava, Pivonková","Pivonková 9, 82101 Bratislava-Ružinov",314,30,150
+100000329,"Materská škola - Bratislava, Prešovská","Prešovská 28, 82108 Bratislava-Ružinov",198,20,100
+100000331,"EP - materská škola - Bratislava, Rádiová","Rádiová 52, 82104 Bratislava-Ružinov",0,24,120
+100000336,"ZŠ - Bratislava, Ružová dolina","Ružová dolina 29, 82109 Bratislava-Ružinov",687,37,185
+100000358,"Materská škola - Bratislava, Stálicová","Stálicová 2, 82102 Bratislava-Ružinov",333,31,155
+100000365,"EP - materská škola - Bratislava, Šalviová","Šalviová 5, 82101 Bratislava-Ružinov",0,30,150
+100000367,"Materská škola - Bratislava, Šťastná","Šťastná 26, 82705 Bratislava-Ružinov",158,17,85
+100000370,"EP - materská škola - Bratislava, Tekovská","Tekovská 7-9, 82108 Bratislava-Ružinov",0,17,85
+100000379,"Materská škola - Bratislava, Velehradská","Velehradská 24, 82108 Bratislava-Ružinov",161,17,85
+100000384,"ZŠ - Bratislava, Vrútocká","Vrútocká 58, 82104 Bratislava-Ružinov",541,37,185
+100000389,"Materská škola - Bratislava, Západná","Západná 2, 82104 Bratislava-Ružinov",180,17,85
+100000394,"EP - materská škola - Bratislava, Hnilecká","Hnilecká 2, 82107 Bratislava-Vrakuňa",0,24,120
+100000396,"Materská škola - Bratislava, Kaméliová","Kaméliová 10, 82107 Bratislava-Vrakuňa",246,24,120
+100000397,"Materská škola - Bratislava, Kríková","Kríková 20, 82107 Bratislava-Vrakuňa",151,16,80
+100000401,"ZŠ - Bratislava, Rajčianska","Rajčianska 3, 82107 Bratislava-Vrakuňa",726,51,255
+100000406,"ZŠ - Bratislava, Železničná","Železničná 14, 82107 Bratislava-Vrakuňa",826,53,265
+100000410,"ZŠ - Bratislava, Žitavská","Žitavská 1, 82107 Bratislava-Vrakuňa",498,36,180
+100000414,"EP - MŠ pri ZŠ - Bratislava, Cádrova","Cádrova 15, 83101 Bratislava-Nové Mesto",50,22,110
+100000417,"ZŠ s MŠ - Bratislava, Cádrova","Cádrova 23, 83101 Bratislava-Nové Mesto",407,28,140
+100000431,"ZŠ s MŠ - Bratislava, Česká","Česká 10, 83103 Bratislava-Nové Mesto",301,20,100
+100000452,"ZŠ s MŠ - Bratislava, Jeséniova","Jeséniova 54, 83101 Bratislava-Nové Mesto",333,31,155
+100000455,"EP - MŠ pri ZŠ - Bratislava, Jeséniova","Jeséniova 61, 83101 Bratislava-Nové Mesto",134,18,90
+100000462,"EP - MŠ pri ZŠ - Bratislava, Legerského","Legerského 18, 83102 Bratislava-Nové Mesto",83,36,180
+100000465,"EP - MŠ pri ZŠ - Bratislava, Letná","Letná 7, 83103 Bratislava-Nové Mesto",113,28,140
+100000474,"EP - MŠ pri ZŠ - Bratislava, Na Revíne","Na Revíne 14, 83101 Bratislava-Nové Mesto",70,22,110
+100000476,"ZŠ s MŠ - Bratislava, Odborárska","Odborárska 2, 83102 Bratislava-Nové Mesto",326,26,130
+100000477,"Materská škola pri ZŠ - Bratislava, Odborárska","Odborárska 2, 83102 Bratislava-Nové Mesto",87,14,70
+100000482,"EP - MŠ pri ZŠ - Bratislava, Osadná","Osadná 5, 83103 Bratislava-Nové Mesto",32,13,65
+100000485,"EP - MŠ pri ZŠ - Bratislava, Pionierska 12/A","Pionierska 12/A, 83102 Bratislava-Nové Mesto",81,36,180
+100000496,"EP - MŠ pri ZŠ - Bratislava, Rešetkova","Rešetkova 6, 83103 Bratislava-Nové Mesto",49,13,65
+100000497,"ZŠ s MŠ - Bratislava, Riazanská","Riazanská 75, 83103 Bratislava-Nové Mesto",338,32,160
+100000504,"ZŠ s MŠ - Bratislava, Sibírska","Sibírska 39, 83102 Bratislava-Nové Mesto",533,37,185
+100000507,"EP - MŠ pri ZŠ - Bratislava, Šancová","Šancová 65, 83104 Bratislava-Nové Mesto",93,23,115
+100000512,"EP - MŠ pri ZŠ - Bratislava, Šuňavcova","Šuňavcova 13, 83102 Bratislava-Nové Mesto",81,36,180
+100000514,"EP - MŠ pri ZŠ - Bratislava, Teplická","Teplická 5, 83102 Bratislava-Nové Mesto",85,28,140
+100000524,"ZŠ s MŠ - Bratislava, Za kasárňou","Za kasárňou 2, 83103 Bratislava-Nové Mesto",857,60,300
+100000530,"Materská škola - Bratislava, Barónka","Barónka 17, 83106 Bratislava-Rača",130,13,65
+100000532,"Materská škola - Bratislava, Cyprichova","Cyprichova 74, 83154 Bratislava-Rača",80,8,40
+100000541,"Materská škola - Bratislava, Gelnická","Gelnická 34, 83106 Bratislava-Rača",110,14,70
+100000552,"ZŠ s MŠ - Bratislava, Hubeného","Hubeného 25, 83153 Bratislava-Rača",805,50,250
+100000553,"Materská škola pri ZŠ - Bratislava, Hubeného","Hubeného 25, 83154 Bratislava-Rača",104,23,115
+100000567,"Materská škola - Bratislava, Plickova","Plickova 16, 83106 Bratislava-Rača",88,8,40
+100000569,"Materská škola - Bratislava, Pri Šajbách 22A","Pri Šajbách 22A, 83106 Bratislava-Rača",98,10,50
+100000571,"Materská škola - Bratislava, Tbiliská","Tbiliská 2, 83106 Bratislava-Rača",101,13,65
+100000575,"ZŠ - Bratislava, Tbiliská","Tbiliská 4, 83106 Bratislava-Rača",835,55,275
+100000577,"Materská škola - Bratislava, Koniarkova","Koniarkova 9, 83107 Bratislava-Vajnory",190,16,80
+100000583,"ZŠ - Bratislava, Osloboditeľská","Osloboditeľská 1, 83107 Bratislava-Vajnory",458,36,180
+100000594,"EP-ZŠ - Bratislava, Ivana Bukovčana","Ivana Bukovčana 1, 84108 Bratislava-Dev. Nová Ves",0,67,335
+100000596,"EP-Materská škola - Bratislava, J.Smreka","Jána Smreka 8, 84108 Bratislava-Dev. Nová Ves",0,39,195
+100000597,"EP-Materská škola - Bratislava, Milana Marečka","Milana Marečka 16, 84108 Bratislava-Dev. Nová Ves",0,34,170
+100000603,"Materská škola - Bratislava, Kremeľská","Kremeľská 36, 84110 Bratislava-Devín",50,7,35
+100000609,"ZŠ - Bratislava, Ivana Bukovčana","Ivana Bukovčana 3, 84108 Bratislava-Dev. Nová Ves",929,67,335
+100000616,"Materská škola - Bratislava, Milana Marečka","Milana Marečka 20, 84108 Bratislava-Dev. Nová Ves",344,34,170
+100000621,"ZŠ - Bratislava, Pavla Horova","Pavla Horova 16, 84108 Bratislava-Dev. Nová Ves",511,34,170
+100000623,"Materská škola - Bratislava, Pavla Horova","Pavla Horova 3, 84108 Bratislava-Dev. Nová Ves",333,39,195
+100000638,"Materská škola - Bratislava, Bazovského","Bazovského 4, 84101 Bratislava-Dúbravka",69,98,490
+100000640,"ZŠ - Bratislava, Beňovského","Beňovského 1, 84101 Bratislava-Dúbravka",748,39,195
+100000651,"Materská škola - Bratislava, Cabanova","Cabanova 44, 84102 Bratislava-Dúbravka",98,98,490
+100000654,"Materská škola - Bratislava, Damborského","Damborského 3, 84101 Bratislava-Dúbravka",80,98,490
+100000657,"Materská škola - Bratislava, Galbavého","Galbavého 5, 84101 Bratislava-Dúbravka",85,98,490
+100000670,"Materská škola - Bratislava, Nejedlého","Nejedlého 8, 84102 Bratislava-Dúbravka",85,98,490
+100000671,"ZŠ - Bratislava, Nejedlého","Nejedlého 8, 84102 Bratislava-Dúbravka",537,39,195
+100000675,"Materská škola - Bratislava, Ožvoldíkova","Ožvoldíkova 15, 84102 Bratislava-Dúbravka",84,98,490
+100000684,"ZŠ - Bratislava, Pri kríži","Pri kríži 11, 84102 Bratislava-Dúbravka",704,44,220
+100000687,"Materská škola - Bratislava, Pri kríži","Pri kríži 2, 84102 Bratislava-Dúbravka",87,98,490
+100000689,"Materská škola - Bratislava, Sekurisova","Sekurisova 10, 84102 Bratislava-Dúbravka",86,98,490
+100000691,"ZŠ - Bratislava, Sokolíkova","Sokolíkova 2, 84101 Bratislava-Dúbravka",624,38,190
+100000695,"Materská škola - Bratislava, Švantnerova","Švantnerova 1, 84102 Bratislava-Dúbravka",87,98,490
+100000697,"Materská škola - Bratislava, Ušiakova","Ušiakova 1, 84101 Bratislava-Dúbravka",92,98,490
+100000700,"Materská škola - Bratislava, Adámiho","Adámiho 11, 84105 Bratislava-Karlova Ves",86,93,465
+100000701,"Materská škola - Bratislava, Borská","Borská 4, 84104 Bratislava-Karlova Ves",155,93,465
+100000713,"SŠ-EP ZŠ - Bratislava, Farduszova","Farduszova 10, 84105 Bratislava-Karlova Ves",0,74,370
+100000720,"ZŠ - Bratislava, Karloveská","Karloveská 61, 84104 Bratislava-Karlova Ves",617,43,215
+100000724,"Materská škola - Bratislava, Kolískova","Kolískova 14, 84105 Bratislava-Karlova Ves",151,93,465
+100000729,"Materská škola - Bratislava, Ladislava Sáru","Ladislava Sáru 3, 84104 Bratislava-Karlova Ves",88,93,465
+100000732,"Materská škola - Bratislava, Ľ.Fullu","Ľudovíta Fullu 12, 84105 Bratislava-Karlova Ves",105,93,465
+100000734,"Materská škola - Bratislava, Majerníkova","Majerníkova 11, 84105 Bratislava-Karlova Ves",140,93,465
+100000740,"Materská škola - Bratislava, Majerníkova","Majerníkova 60, 84105 Bratislava-Karlova Ves",66,93,465
+100000745,"ZŠ - Bratislava, Majerníkova","Majerníkova 62, 84105 Bratislava-Karlova Ves",623,43,215
+100000755,"Materská škola - Bratislava, Pod Rovnicami","Pod Rovnicami 1, 84104 Bratislava-Karlova Ves",72,93,465
+100000757,"Materská škola - Bratislava, Suchohradská","Suchohradská 3, 84104 Bratislava-Karlova Ves",86,93,465
+100000769,"SŠ-ZŠ - Bratislava, Tilgnerova","Tilgnerova 14, 84105 Bratislava-Karlova Ves",700,74,370
+100000783,"Materská škola - Bratislava, Heyrovského","Heyrovského 4, 84103 Bratislava-Lamač",228,23,115
+100000787,"ZŠ - Bratislava, Malokarpatské nám.","Malokarpatské nám. 1, 84103 Bratislava-Lamač",682,48,240
+100000789,"EP - materská škola - Bratislava, Malokarpatské nám.","Malokarpatské nám. 6, 84103 Bratislava-Lamač",0,23,115
+100000798,"ZŠ s MŠ - Bratislava, Hargašova","Hargašova 5, 84106 Bratislava-Záh. Bystrica",825,47,235
+100000807,"Materská škola - Bratislava, Hraničiarska","Hraničiarska 101, 85110 Bratislava-Čunovo",56,11,55
+100000811,"ZŠ s MŠ - Bratislava, Trnková","Trnková 1, 85110 Bratislava-Jarovce",365,26,130
+100000813,"EP - MŠ pri ZŠ - Bratislava, Trnková","Trnková 4, 85110 Bratislava-Jarovce",48,21,105
+100000824,"Materská škola - Bratislava, Bohrova","Bohrova 1, 85101 Bratislava-Petržalka",190,312,1560
+100000825,"Materská škola - Bratislava, Bradáčova","Bradáčova 4, 85102 Bratislava-Petržalka",83,312,1560
+100000831,"ZŠ - Bratislava, Budatínska","Budatínska 61, 85106 Bratislava-Petržalka",781,60,300
+100000832,"Materská škola - Bratislava, Bulíkova","Bulíkova 25, 85104 Bratislava-Petržalka",92,312,1560
+100000835,"Materská škola - Bratislava, Bzovícka","Bzovícka 6, 85107 Bratislava-Petržalka",154,312,1560
+100000837,"ZŠ - Bratislava, Černyševského","Černyševského 8, 85101 Bratislava-Petržalka",644,47,235
+100000842,"ZŠ - Bratislava, Dudova","Dudova 2, 85102 Bratislava-Petržalka",681,50,250
+100000856,"ZŠ - Bratislava, Gessayova","Gessayova 2, 85103 Bratislava-Petržalka",519,38,190
+100000860,"Materská škola - Bratislava, Gessayova","Gessayova 31, 85103 Bratislava-Petržalka",90,312,1560
+100000866,"Materská škola - Bratislava, Haanova","Haanova 9, 85104 Bratislava-Petržalka",94,312,1560
+100000873,"Materská škola - Bratislava, Holíčska","Holíčska 30, 85105 Bratislava-Petržalka",81,312,1560
+100000875,"Materská škola - Bratislava, Holíčska","Holíčska 50, 85105 Bratislava-Petržalka",40,312,1560
+100000876,"ZŠ - Bratislava, Holíčska","Holíčska 50, 85105 Bratislava-Petržalka",552,38,190
+100000884,"Materská škola - Bratislava, Iľjušinova","Iľjušinova 1, 85101 Bratislava-Petržalka",157,312,1560
+100000886,"Materská škola - Bratislava, Jankolova","Jankolova 8, 85104 Bratislava-Petržalka",95,312,1560
+100000897,"ZŠ - Bratislava, Lachova","Lachova 1, 85103 Bratislava-Petržalka",555,42,210
+100000899,"Materská škola - Bratislava, Lachova","Lachova 31, 85103 Bratislava-Petržalka",102,312,1560
+100000903,"Materská škola - Bratislava, Lietavská","Lietavská 1, 85106 Bratislava-Petržalka",190,312,1560
+100000907,"Materská škola - Bratislava, Macharova","Macharova 1, 85101 Bratislava-Petržalka",78,312,1560
+100000910,"ZŠ - Bratislava, Nobelovo nám.","Nobelovo námestie 6, 85101 Bratislava-Petržalka",626,42,210
+100000919,"ZŠ - Bratislava, Pankúchova","Pankúchova 4, 85104 Bratislava-Petržalka",738,48,240
+100000922,"Materská škola - Bratislava, Pifflova","Pifflova 10, 85101 Bratislava-Petržalka",161,312,1560
+100000926,"ZŠ - Bratislava, Prokofievova","Prokofievova 5, 85101 Bratislava-Petržalka",402,45,225
+100000928,"Materská škola - Bratislava, Röntgenova","Röntgenova 16, 85101 Bratislava-Petržalka",155,312,1560
+100000930,"Materská škola - Bratislava, Rovniankova","Rovniankova 8, 85102 Bratislava-Petržalka",92,312,1560
+100000933,"Materská škola - Bratislava, Strečnianska","Strečnianska 2, 85105 Bratislava-Petržalka",144,312,1560
+100000939,"Materská škola - Bratislava, Ševčenkova","Ševčenkova 35, 85101 Bratislava-Petržalka",149,312,1560
+100000941,"Materská škola - Bratislava, Šustekova","Šustekova 33, 85104 Bratislava-Petržalka",110,312,1560
+100000953,"ZŠ - Bratislava, Tupolevova","Tupolevova 20, 85101 Bratislava-Petržalka",749,50,250
+100000956,"ZŠ - Bratislava, Turnianska","Turnianska 10, 85107 Bratislava-Petržalka",815,64,320
+100000959,"Materská škola - Bratislava, Turnianska","Turnianska 6, 85107 Bratislava-Petržalka",188,312,1560
+100001001,"EP-MŠ pri ZŠ - Bratislava, Kovácsova","Kovácsova 465, 85110 Bratislava-Rusovce",96,17,85
+100001005,"ZŠ s MŠ - Bratislava, Vývojová","Vývojová 228, 85110 Bratislava-Rusovce",431,29,145
+100016896,"Materská škola - Bratislava, Nobelovo nám.","Nobelovo námestie 6, 85101 Bratislava-Petržalka",42,312,1560
+100016897,"Materská škola - Bratislava, Tupolevova","Tupolevova 20, 85101 Bratislava-Petržalka",75,312,1560
+100017251,"EP-materská škola - Bratislava, Pavla Horova","Pavla Horova 16, 84108 Bratislava-Dev. Nová Ves",0,39,195
+100017263,"Materská škola - Bratislava, Kalinčiakova","Kalinčiakova 12, 83104 Bratislava-Nové Mesto",78,13,65
+100017341,"Materská škola - Bratislava, Gessayova","Gessayova 2, 85103 Bratislava-Petržalka",40,312,1560
+100017698,"ZŠ s MŠ - Bratislava, Kalinčiakova","Kalinčiakova 12, 83104 Bratislava-Nové Mesto",500,35,175
+100017795,"EP-Materská škola - Bratislava, Vietnamská","Vietnamská 13, 82104 Bratislava-Ružinov",0,24,120
+100018153,"Materská škola - Bratislava, Fedákova","Fedákova 1, 84102 Bratislava-Dúbravka",91,98,490
+100018358,"Materská škola - Bratislava, Vyšehradská","Vyšehradská 17, 85106 Bratislava-Petržalka",141,312,1560
+100018422,"EP-MŠ - Bratislava, Hargašova","Hargašova 7, 84106 Bratislava-Záh. Bystrica",216,32,160
+100018514,"Materská škola - Bratislava, Bullova","Bullova 2, 84101 Bratislava-Dúbravka",91,98,490
+100018683,"Materská škola - Óvoda - Bratislava, Komárovská","Komárovská 58, 82106 Bratislava-Podunajské Bis",55,7,35
+100018711,"ZŠ s MŠ - Bratislava, Dubová","Dubová 1, 81104 Bratislava-Staré Mesto",450,34,170
+100018714,"EP - MŠ pri ZŠ - Bratislava, Brnianska","Brnianska 47, 81104 Bratislava-Staré Mesto",37,11,55
+100018840,"ZŠ s MŠ - Bratislava, Borodáčova","Borodáčova 2, 82103 Bratislava-Ružinov",481,32,160
+100018841,"MŠ pri ZŠ - Bratislava, Borodáčova","Borodáčova 2, 82103 Bratislava-Ružinov",72,18,90
+100018869,"EP - Materská škola - Bratislava, Banšelova","Banšelova 4, 82104 Bratislava-Ružinov",0,24,120
+100018911,"SŠ-ZŠ - Bratislava, Ostredková","Ostredková 10, 82102 Bratislava-Ružinov",148,42,210
+100018923,"Materská škola - Bratislava, Novohorská","Novohorská 7487/1, 83106 Bratislava-Rača",81,9,45
+100018927,"SŠ-ZŠ - Bratislava, Pankúchova","Pankúchova 6, 85104 Bratislava-Petržalka",279,64,320
+100018969,"Materská škola - Bratislava, Bodvianska","Bodvianska 4, 82107 Bratislava-Vrakuňa",148,17,85
+100019184,"EP-Materská škola - Bratislava, Šíravská","Šíravská 8, 82107 Bratislava-Vrakuňa",0,17,85
+100019360,"EP - MŠ - Bratislava, Milana Šimečku","Milana Šimečku 4, 84103 Bratislava-Lamač",0,23,115
+100019479,"EP - ZŠ - Bratislava, Tomášikova","Tomášikova 4, 82129 Bratislava-Ružinov",0,32,160
+100019556,"Materská škola - Bratislava, Turnianska","Turnianska 10, 85105 Bratislava-Petržalka",84,312,1560
+100019593,"ZŠ - Bratislava, Plickova","Plickova 9, 83106 Bratislava-Rača",327,21,105
+100019655,"Mater. škola - Bratislava, Cédrová","Cédrová ulica 6, 85110 Bratislava-Čunovo",72,11,55
+100019736,"Mater. škola - Bratislava, Fedinova","Fedinova 7, 85101 Bratislava-Petržalka",84,312,1560
+100019825,"EP- MŠ - Bratislava, Tomášikova","Tomášikova 25, 82101 Bratislava-Ružinov",0,31,155
+100019828,"MŠ - Bratislava, Fialová","Fialová 12, 85107 Bratislava-Petržalka",69,312,1560
+100019873,"EP MŠ - Bratislava, Hraničná","Hraničná 22, 82105 Bratislava-Ružinov",0,17,85
+100019978,"EP MŠ - Bratislava, M.Marečka","M. Marečka 10, 84108 Bratislava-Dev. Nová Ves",0,34,170
+100019979,"MŠ - Bratislava, Ivanská c.32E","Ivanská cesta 32E, 82104 Bratislava-Ružinov",56,6,30
+100020006,"EP - MŠ - Bratislava,  Františka Kubu","Ulica Františka Kubu 6, 83106 Bratislava-Rača",0,13,65
+100020283,"MŠ - MOSR - Bratislava, Nám.generála Viesta","Námestie generála Viesta, 83103 Bratislava-Nové Mesto",26,7,35
+100020407,"EP - Bratislava, Trnková","Trnková 2, 85110 Bratislava-Jarovce",106,21,105
+100020446,"MŠ - Bratislava, Kadnárova","Kadnárova 69, 83151 Bratislava-Rača",34,4,20
+100020621,"EP - ZŠ s MŠ - Bratislava, Odborárska 14271/2A","Odborárska 14271/2A, 83102 Bratislava-Nové Mesto",0,14,70
+100020625,"EP - ZŠ s MŠ - Bratislava, Teplická 2397/5B","Teplická 2397/5B, 83102 Bratislava-Nové Mesto",0,28,140
+,,"undefined, undefined",0,0,0
